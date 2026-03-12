@@ -1,0 +1,1106 @@
+- generic [ref=e1]:
+  - dialog "Cookie Consent Banner" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]: We use cookies to enhance your development experience and keep your data secure.
+      - link "Privacy Policy" [ref=e5] [cursor=pointer]:
+        - /url: https://lovable.dev/privacy
+    - generic [ref=e6]:
+      - button "Accept all" [ref=e7] [cursor=pointer]
+      - button "Manage preferences" [ref=e8] [cursor=pointer]
+  - generic [ref=e9]:
+    - generic [ref=e31]:
+      - navigation [ref=e32]:
+        - generic [ref=e35]:
+          - generic [ref=e36]:
+            - button "French Language Coach Previewing last saved version" [ref=e38] [cursor=pointer]:
+              - img [ref=e39]
+              - generic [ref=e49]:
+                - generic [ref=e50]:
+                  - paragraph [ref=e51]: French Language Coach
+                  - img [ref=e52]
+                - paragraph [ref=e55]: Previewing last saved version
+            - generic [ref=e56]:
+              - button "View history" [ref=e57] [cursor=pointer]:
+                - img
+              - button "Open sidebar" [ref=e58] [cursor=pointer]:
+                - img
+          - generic [ref=e59]:
+            - generic [ref=e61]:
+              - button [ref=e63] [cursor=pointer]:
+                - generic [ref=e67]:
+                  - img
+              - generic [ref=e68]:
+                - button [ref=e70] [cursor=pointer]:
+                  - generic [ref=e74]:
+                    - img
+                - button [ref=e76] [cursor=pointer]:
+                  - generic [ref=e80]:
+                    - img
+                - button "Code" [ref=e82] [cursor=pointer]:
+                  - generic [ref=e85]:
+                    - generic [ref=e86]:
+                      - img
+                    - generic [ref=e87]: Code
+                - button [ref=e89] [cursor=pointer]:
+                  - generic [ref=e93]:
+                    - img
+              - button [ref=e95] [cursor=pointer]:
+                - img
+            - paragraph [ref=e97]: Code
+            - generic [ref=e99]:
+              - paragraph [ref=e100]: Read only
+              - button "Upgrade" [ref=e101] [cursor=pointer]
+              - button "Close" [ref=e102] [cursor=pointer]:
+                - generic [ref=e103]: Close
+      - main [ref=e104]:
+        - generic [ref=e106]:
+          - generic [ref=e107]:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic [ref=e108]:
+                          - generic [ref=e109]: 2 Feb
+                          - generic [ref=e110]: at 21:05
+                        - generic [ref=e111]:
+                          - generic "DIALEK_frontend.jpeg" [ref=e113] [cursor=pointer]:
+                            - img "DIALEK_frontend.jpeg" [ref=e115]
+                            - button [ref=e116]:
+                              - img
+                          - generic [ref=e117]:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - paragraph: Okay, so I want you to generate a front-end mock-up, uh, based on the attached image, that essentially hovers, highlights all the grammatical, vocab, functional errors in the user's French, as well as key, uh, corrections from the tutor, or basically, any word or phrase from the tutor should be able to be clickable as well. And it would generate just a breakdown of the grammar in that structure, a ...
+                                - button "Show more" [ref=e118] [cursor=pointer]
+                          - button "Copy message" [ref=e119] [cursor=pointer]:
+                            - img [ref=e120]
+                  - generic [ref=e122]:
+                    - generic:
+                      - button "Thought for 27s":
+                        - generic:
+                          - generic: Thought for 27s
+                      - generic:
+                        - paragraph: "I'll build a French language learning conversation interface with interactive error highlighting and LLM-powered analysis. Let me break down what I'll implement:"
+                        - paragraph:
+                          - strong [ref=e123]: "Features for V1:"
+                        - list [ref=e124]:
+                          - listitem [ref=e125]: Conversation transcript view (User/Tutor messages)
+                          - listitem [ref=e126]: "Highlighted errors: pastel pink (grammar) → darker pink on hover, pastel blue (vocab) → darker blue on hover"
+                          - listitem [ref=e127]: Clickable highlights opening a side panel with grammar breakdown & vocab definitions
+                          - listitem [ref=e128]: LLM integration for error analysis
+                        - paragraph: "First, I need to enable Lovable Cloud for the LLM backend:"
+                      - button "1 tool used No tasks tracked yet." [ref=e129] [cursor=pointer]:
+                        - generic [ref=e130]:
+                          - generic:
+                            - generic:
+                              - generic [ref=e132]: 1 tool used
+                              - img [ref=e133]
+                          - generic:
+                            - generic:
+                              - paragraph
+                        - generic [ref=e135]:
+                          - generic: No tasks tracked yet.
+                      - generic [ref=e136] [cursor=pointer]:
+                        - button "Revert to this message" [ref=e137]:
+                          - img [ref=e138]
+                        - button "Helpful" [ref=e140]:
+                          - img [ref=e141]
+                        - button "Not helpful" [ref=e143]:
+                          - img [ref=e144]
+                        - button "Copy message" [ref=e146]:
+                          - img [ref=e148]
+                        - button "More options" [ref=e150]:
+                          - img [ref=e151]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic [ref=e153]:
+                          - generic [ref=e154]: 2 Feb
+                          - generic [ref=e155]: at 21:05
+                        - generic [ref=e157]:
+                          - generic: Allowed "Enable Cloud"
+                  - generic [ref=e158]:
+                    - generic:
+                      - generic:
+                        - paragraph: "Now let me enable Lovable AI for the LLM functionality:"
+                      - generic [ref=e159]:
+                        - generic [ref=e160]:
+                          - generic:
+                            - generic [ref=e162]: Connect to Lovable Cloud
+                            - button "Bookmark in history" [ref=e163] [cursor=pointer]:
+                              - img [ref=e164]
+                          - generic:
+                            - generic:
+                              - paragraph
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic [ref=e166]:
+                                - generic:
+                                  - generic:
+                                    - button "Add error highlight colors to design system" [disabled]:
+                                      - generic [ref=e168]:
+                                        - img [ref=e169]
+                                        - img [ref=e171]
+                                        - img [ref=e173]
+                                        - img [ref=e175]
+                                        - img [ref=e177]
+                                        - img [ref=e179]
+                                      - generic: Add error highlight colors to design system
+                                - generic:
+                                  - generic:
+                                    - button "Create conversation UI with highlights" [disabled]:
+                                      - generic [ref=e183]:
+                                        - img [ref=e184]
+                                        - img [ref=e186]
+                                        - img [ref=e188]
+                                        - img [ref=e190]
+                                        - img [ref=e192]
+                                        - img [ref=e194]
+                                      - generic: Create conversation UI with highlights
+                                - generic:
+                                  - generic:
+                                    - button "Create breakdown side panel" [disabled]:
+                                      - generic [ref=e198]:
+                                        - img [ref=e199]
+                                        - img [ref=e201]
+                                        - img [ref=e203]
+                                        - img [ref=e205]
+                                        - img [ref=e207]
+                                        - img [ref=e209]
+                                      - generic: Create breakdown side panel
+                                - generic:
+                                  - generic:
+                                    - button "Create edge function for LLM analysis" [disabled]:
+                                      - generic [ref=e213]:
+                                        - img [ref=e214]
+                                        - img [ref=e216]
+                                        - img [ref=e218]
+                                        - img [ref=e220]
+                                        - img [ref=e222]
+                                        - img [ref=e224]
+                                      - generic: Create edge function for LLM analysis
+                              - button "Hide tasks" [ref=e228] [cursor=pointer]:
+                                - img [ref=e229]
+                        - generic [ref=e231]:
+                          - button "Details" [ref=e233] [cursor=pointer]
+                          - button "Preview" [ref=e235] [cursor=pointer]
+                      - generic:
+                        - paragraph:
+                          - text: I've built the
+                          - strong [ref=e236]: Dialek
+                          - text: "French language learning interface with:"
+                        - paragraph:
+                          - strong [ref=e237]: "Features:"
+                        - list [ref=e238]:
+                          - listitem [ref=e239]:
+                            - strong [ref=e240]: Conversation transcript view
+                            - text: "- Shows User/Tutor messages with sample French conversation"
+                          - listitem [ref=e241]:
+                            - strong [ref=e242]: Interactive error highlighting
+                            - text: "- Pastel pink for grammar errors, pastel blue for vocab, yellow for tutor phrases"
+                          - listitem [ref=e243]:
+                            - strong [ref=e244]: Hover effects
+                            - text: "- Colors darken on hover as specified"
+                          - listitem [ref=e245]:
+                            - strong [ref=e246]: Clickable breakdowns
+                            - text: "- Side panel slides in with grammar rules, vocab roots/definitions, examples, and tips"
+                          - listitem [ref=e247]:
+                            - strong [ref=e248]: LLM-powered analysis
+                            - text: "- Backend function analyzes French text using AI to identify errors"
+                        - paragraph:
+                          - strong [ref=e249]: "How to use:"
+                        - list [ref=e250]:
+                          - listitem [ref=e251]:
+                            - text: Click
+                            - strong [ref=e252]: "\"Analyze Conversation\""
+                            - text: to run the AI analysis
+                          - listitem [ref=e253]: Highlighted text will appear - hover to see the color change
+                          - listitem [ref=e254]: Click any highlight to open the detailed breakdown panel on the right
+                        - paragraph: The AI identifies genuine grammar mistakes (conjugation, agreement, tense), vocabulary errors, and key educational phrases from the tutor, providing English explanations tailored for a French learner.
+                      - generic [ref=e255] [cursor=pointer]:
+                        - button "Revert to this message" [ref=e256]:
+                          - img [ref=e257]
+                        - button "Helpful" [ref=e259]:
+                          - img [ref=e260]
+                        - button "Not helpful" [ref=e262]:
+                          - img [ref=e263]
+                        - button "Copy message" [ref=e265]:
+                          - img [ref=e267]
+                        - button "More options" [ref=e269]:
+                          - img [ref=e270]
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic [ref=e272]:
+                          - generic [ref=e273]: 2 Feb
+                          - generic [ref=e274]: at 21:14
+                        - generic [ref=e275]:
+                          - generic [ref=e276]:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - paragraph: "Conversation 1: The \"Animus\" Project User: Bonjour. Ah oui... ce moment j'ai un projet qui sont sur le topic psychologie et Large Language Models. Alors... le projet s'appelle Animus et le projet c'est un projet qui sont fait du profil psychologie... utilisé LLMs. Donc on fait en une set questions... ou une conversation qui le LLM est demandé quelles questions avec le user... avec le user... I don ..."
+                                - button "Show more" [ref=e277] [cursor=pointer]
+                          - generic:
+                            - button "Edit message" [ref=e278] [cursor=pointer]:
+                              - img [ref=e279]
+                            - button "Copy message" [ref=e281] [cursor=pointer]:
+                              - img [ref=e282]
+                  - generic [ref=e284]:
+                    - generic:
+                      - button "Thought for 9s":
+                        - generic:
+                          - generic: Thought for 9s
+                      - generic:
+                        - paragraph: I'll add a collapsible sidebar for conversation navigation, fix the highlighting logic, and make the UI more minimal/technical.
+                      - generic [ref=e285]:
+                        - generic [ref=e286]:
+                          - generic:
+                            - generic [ref=e288]: Add conversation navigation
+                            - button "Bookmark in history" [ref=e289] [cursor=pointer]:
+                              - img [ref=e290]
+                          - generic:
+                            - generic:
+                              - paragraph
+                        - generic [ref=e292]:
+                          - generic: No tasks tracked yet.
+                        - generic [ref=e293]:
+                          - button "Details" [ref=e295] [cursor=pointer]
+                          - button "Preview" [ref=e297] [cursor=pointer]
+                      - generic:
+                        - paragraph: "Done! I've added:"
+                        - list [ref=e298]:
+                          - listitem [ref=e299]:
+                            - strong [ref=e300]: Collapsible sidebar
+                            - text: on the left with all 4 conversations - click to switch, session context updates accordingly
+                          - listitem [ref=e301]:
+                            - strong [ref=e302]: Fixed highlight alignment
+                            - text: "- now uses text matching instead of relying on LLM-provided indices"
+                          - listitem [ref=e303]:
+                            - strong [ref=e304]: More technical/minimal look
+                            - text: "- removed icons, using monospace fonts, uppercase labels, simpler borders"
+                          - listitem [ref=e305]:
+                            - strong [ref=e306]: More margins
+                            - text: "- increased padding to 8 units"
+                          - listitem [ref=e307]:
+                            - strong [ref=e308]: Full conversations
+                            - text: "- all 4 transcripts with scrollable content"
+                        - paragraph:
+                          - text: The UI is now more raw/technical like the reference image - minimal decorations, font-mono labels, bracket notation like
+                          - generic [ref=e309]: "[GRAMMAR]"
+                          - text: and
+                          - generic [ref=e310]: "[×]"
+                          - text: .
+                      - generic [ref=e311] [cursor=pointer]:
+                        - button "Undo latest edit" [ref=e312]:
+                          - img [ref=e313]
+                        - button "Helpful" [ref=e315]:
+                          - img [ref=e316]
+                        - button "Not helpful" [ref=e318]:
+                          - img [ref=e319]
+                        - button "Copy message" [ref=e321]:
+                          - img [ref=e323]
+                        - button "More options" [ref=e325]:
+                          - img [ref=e326]
+                - button "Scroll to bottom" [ref=e328] [cursor=pointer]:
+                  - img [ref=e329]
+            - generic [ref=e331]:
+              - generic [ref=e332]:
+                - button "Test sidebar and analysis" [ref=e334] [cursor=pointer]
+                - button "Add export/save feature" [ref=e336] [cursor=pointer]
+                - button "Add keyboard navigation" [ref=e338] [cursor=pointer]
+                - button "Add error patterns summary" [ref=e340] [cursor=pointer]
+              - generic [ref=e341]:
+                - generic:
+                  - generic:
+                    - button "Back to Preview" [ref=e342] [cursor=pointer]:
+                      - img [ref=e343]
+                      - generic [ref=e345]: Back to Preview
+                    - generic [ref=e346]:
+                      - img [ref=e347]
+                      - generic [ref=e349]: Code
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: Ask Lovable...
+                      - generic:
+                        - generic "Chat input":
+                          - paragraph [ref=e350]
+                - generic:
+                  - button [ref=e351] [cursor=pointer]:
+                    - img
+                  - button "Visual edits" [ref=e352] [cursor=pointer]:
+                    - img
+                    - text: Visual edits
+                  - generic [ref=e353]:
+                    - button "Plan" [ref=e355] [cursor=pointer]
+                    - button "Start voice recording" [ref=e356] [cursor=pointer]:
+                      - img
+                    - button [disabled] [ref=e357]:
+                      - img
+            - generic:
+              - img
+              - heading "Add files" [level=1]
+              - paragraph: Drop any files here to add them to your message
+          - separator [ref=e358]
+          - generic [ref=e365]:
+            - generic [ref=e367]:
+              - tablist [ref=e368]:
+                - tab "Files" [selected] [ref=e369] [cursor=pointer]:
+                  - img [ref=e370]
+                  - text: Files
+                - tab "Search" [ref=e372] [cursor=pointer]:
+                  - img [ref=e373]
+                  - text: Search
+              - tabpanel "Files" [ref=e375]:
+                - textbox "Search files" [ref=e377]
+                - generic [ref=e378]:
+                  - generic [ref=e379]:
+                    - button "public Reference directory in chat" [ref=e380] [cursor=pointer]:
+                      - img [ref=e382]
+                      - generic "public" [ref=e384]
+                      - button "Reference directory in chat" [ref=e385]:
+                        - img
+                    - generic [ref=e386]:
+                      - button "favicon.ico Reference file in chat" [ref=e388] [cursor=pointer]:
+                        - img [ref=e390]
+                        - generic "favicon.ico" [ref=e392]
+                        - button "Reference file in chat" [ref=e393]:
+                          - img
+                      - button "placeholder.svg Reference file in chat" [ref=e395] [cursor=pointer]:
+                        - img [ref=e397]
+                        - generic "placeholder.svg" [ref=e399]
+                        - button "Reference file in chat" [ref=e400]:
+                          - img
+                      - button "robots.txt Reference file in chat" [ref=e402] [cursor=pointer]:
+                        - img [ref=e404]
+                        - generic "robots.txt" [ref=e406]
+                        - button "Reference file in chat" [ref=e407]:
+                          - img
+                  - generic [ref=e408]:
+                    - button "src Reference directory in chat" [ref=e409] [cursor=pointer]:
+                      - img [ref=e411]
+                      - generic "src" [ref=e413]
+                      - button "Reference directory in chat" [ref=e414]:
+                        - img
+                    - generic [ref=e415]:
+                      - generic [ref=e416]:
+                        - button "components Reference directory in chat" [ref=e417] [cursor=pointer]:
+                          - img [ref=e419]
+                          - generic "components" [ref=e421]
+                          - button "Reference directory in chat" [ref=e422]:
+                            - img
+                        - generic [ref=e2336]:
+                          - generic [ref=e2337]:
+                            - button "conversation Reference directory in chat" [ref=e2338] [cursor=pointer]:
+                              - img [ref=e2340]
+                              - generic "conversation" [ref=e2342]
+                              - button "Reference directory in chat" [ref=e2343]:
+                                - img
+                            - generic [ref=e2358]:
+                              - button "BreakdownPanel.tsx Reference file in chat" [ref=e2360] [cursor=pointer]:
+                                - img [ref=e2362]
+                                - generic "BreakdownPanel.tsx" [ref=e2364]
+                                - button "Reference file in chat" [ref=e2365]:
+                                  - img
+                              - button "ConversationList.tsx Reference file in chat" [ref=e2367] [cursor=pointer]:
+                                - img [ref=e2369]
+                                - generic "ConversationList.tsx" [ref=e2371]
+                                - button "Reference file in chat" [ref=e2372]:
+                                  - img
+                              - button "ConversationSidebar.tsx Reference file in chat" [ref=e2374] [cursor=pointer]:
+                                - img [ref=e2376]
+                                - generic "ConversationSidebar.tsx" [ref=e2378]
+                                - button "Reference file in chat" [ref=e2379]:
+                                  - img
+                              - button "Header.tsx Reference file in chat" [ref=e2381] [cursor=pointer]:
+                                - img [ref=e2383]
+                                - generic "Header.tsx" [ref=e2385]
+                                - button "Reference file in chat" [ref=e2386]:
+                                  - img
+                              - button "HighlightedText.tsx Reference file in chat" [ref=e2388] [cursor=pointer]:
+                                - img [ref=e2390]
+                                - generic "HighlightedText.tsx" [ref=e2392]
+                                - button "Reference file in chat" [ref=e2393]:
+                                  - img
+                              - button "Legend.tsx Reference file in chat" [ref=e2395] [cursor=pointer]:
+                                - img [ref=e2397]
+                                - generic "Legend.tsx" [ref=e2399]
+                                - button "Reference file in chat" [ref=e2400]:
+                                  - img
+                              - button "MessageBubble.tsx Reference file in chat" [ref=e2402] [cursor=pointer]:
+                                - img [ref=e2404]
+                                - generic "MessageBubble.tsx" [ref=e2406]
+                                - button "Reference file in chat" [ref=e2407]:
+                                  - img
+                          - generic [ref=e2344]:
+                            - button "ui Reference directory in chat" [ref=e2345] [cursor=pointer]:
+                              - img [ref=e2347]
+                              - generic "ui" [ref=e2349]
+                              - button "Reference directory in chat" [ref=e2350]:
+                                - img
+                            - generic [ref=e2408]:
+                              - button "accordion.tsx Reference file in chat" [ref=e2410] [cursor=pointer]:
+                                - img [ref=e2412]
+                                - generic "accordion.tsx" [ref=e2414]
+                                - button "Reference file in chat" [ref=e2415]:
+                                  - img
+                              - button "alert-dialog.tsx Reference file in chat" [ref=e2417] [cursor=pointer]:
+                                - img [ref=e2419]
+                                - generic "alert-dialog.tsx" [ref=e2421]
+                                - button "Reference file in chat" [ref=e2422]:
+                                  - img
+                              - button "alert.tsx Reference file in chat" [ref=e2424] [cursor=pointer]:
+                                - img [ref=e2426]
+                                - generic "alert.tsx" [ref=e2428]
+                                - button "Reference file in chat" [ref=e2429]:
+                                  - img
+                              - button "aspect-ratio.tsx Reference file in chat" [ref=e2431] [cursor=pointer]:
+                                - img [ref=e2433]
+                                - generic "aspect-ratio.tsx" [ref=e2435]
+                                - button "Reference file in chat" [ref=e2436]:
+                                  - img
+                              - button "avatar.tsx Reference file in chat" [ref=e2438] [cursor=pointer]:
+                                - img [ref=e2440]
+                                - generic "avatar.tsx" [ref=e2442]
+                                - button "Reference file in chat" [ref=e2443]:
+                                  - img
+                              - button "badge.tsx Reference file in chat" [ref=e2445] [cursor=pointer]:
+                                - img [ref=e2447]
+                                - generic "badge.tsx" [ref=e2449]
+                                - button "Reference file in chat" [ref=e2450]:
+                                  - img
+                              - button "breadcrumb.tsx Reference file in chat" [ref=e2452] [cursor=pointer]:
+                                - img [ref=e2454]
+                                - generic "breadcrumb.tsx" [ref=e2456]
+                                - button "Reference file in chat" [ref=e2457]:
+                                  - img
+                              - button "button.tsx Reference file in chat" [ref=e2459] [cursor=pointer]:
+                                - img [ref=e2461]
+                                - generic "button.tsx" [ref=e2463]
+                                - button "Reference file in chat" [ref=e2464]:
+                                  - img
+                              - button "calendar.tsx Reference file in chat" [ref=e2466] [cursor=pointer]:
+                                - img [ref=e2468]
+                                - generic "calendar.tsx" [ref=e2470]
+                                - button "Reference file in chat" [ref=e2471]:
+                                  - img
+                              - button "card.tsx Reference file in chat" [ref=e2473] [cursor=pointer]:
+                                - img [ref=e2475]
+                                - generic "card.tsx" [ref=e2477]
+                                - button "Reference file in chat" [ref=e2478]:
+                                  - img
+                              - button "carousel.tsx Reference file in chat" [ref=e2480] [cursor=pointer]:
+                                - img [ref=e2482]
+                                - generic "carousel.tsx" [ref=e2484]
+                                - button "Reference file in chat" [ref=e2485]:
+                                  - img
+                              - button "chart.tsx Reference file in chat" [ref=e2487] [cursor=pointer]:
+                                - img [ref=e2489]
+                                - generic "chart.tsx" [ref=e2491]
+                                - button "Reference file in chat" [ref=e2492]:
+                                  - img
+                              - button "checkbox.tsx Reference file in chat" [ref=e2494] [cursor=pointer]:
+                                - img [ref=e2496]
+                                - generic "checkbox.tsx" [ref=e2498]
+                                - button "Reference file in chat" [ref=e2499]:
+                                  - img
+                              - button "collapsible.tsx Reference file in chat" [ref=e2501] [cursor=pointer]:
+                                - img [ref=e2503]
+                                - generic "collapsible.tsx" [ref=e2505]
+                                - button "Reference file in chat" [ref=e2506]:
+                                  - img
+                              - button "command.tsx Reference file in chat" [ref=e2508] [cursor=pointer]:
+                                - img [ref=e2510]
+                                - generic "command.tsx" [ref=e2512]
+                                - button "Reference file in chat" [ref=e2513]:
+                                  - img
+                              - button "context-menu.tsx Reference file in chat" [ref=e2515] [cursor=pointer]:
+                                - img [ref=e2517]
+                                - generic "context-menu.tsx" [ref=e2519]
+                                - button "Reference file in chat" [ref=e2520]:
+                                  - img
+                              - button "dialog.tsx Reference file in chat" [ref=e2522] [cursor=pointer]:
+                                - img [ref=e2524]
+                                - generic "dialog.tsx" [ref=e2526]
+                                - button "Reference file in chat" [ref=e2527]:
+                                  - img
+                              - button "drawer.tsx Reference file in chat" [ref=e2529] [cursor=pointer]:
+                                - img [ref=e2531]
+                                - generic "drawer.tsx" [ref=e2533]
+                                - button "Reference file in chat" [ref=e2534]:
+                                  - img
+                              - button "dropdown-menu.tsx Reference file in chat" [ref=e2536] [cursor=pointer]:
+                                - img [ref=e2538]
+                                - generic "dropdown-menu.tsx" [ref=e2540]
+                                - button "Reference file in chat" [ref=e2541]:
+                                  - img
+                              - button "form.tsx Reference file in chat" [ref=e2543] [cursor=pointer]:
+                                - img [ref=e2545]
+                                - generic "form.tsx" [ref=e2547]
+                                - button "Reference file in chat" [ref=e2548]:
+                                  - img
+                              - button "hover-card.tsx Reference file in chat" [ref=e2550] [cursor=pointer]:
+                                - img [ref=e2552]
+                                - generic "hover-card.tsx" [ref=e2554]
+                                - button "Reference file in chat" [ref=e2555]:
+                                  - img
+                              - button "input-otp.tsx Reference file in chat" [ref=e2557] [cursor=pointer]:
+                                - img [ref=e2559]
+                                - generic "input-otp.tsx" [ref=e2561]
+                                - button "Reference file in chat" [ref=e2562]:
+                                  - img
+                              - button "input.tsx Reference file in chat" [ref=e2564] [cursor=pointer]:
+                                - img [ref=e2566]
+                                - generic "input.tsx" [ref=e2568]
+                                - button "Reference file in chat" [ref=e2569]:
+                                  - img
+                              - button "label.tsx Reference file in chat" [ref=e2571] [cursor=pointer]:
+                                - img [ref=e2573]
+                                - generic "label.tsx" [ref=e2575]
+                                - button "Reference file in chat" [ref=e2576]:
+                                  - img
+                              - button "menubar.tsx Reference file in chat" [ref=e2578] [cursor=pointer]:
+                                - img [ref=e2580]
+                                - generic "menubar.tsx" [ref=e2582]
+                                - button "Reference file in chat" [ref=e2583]:
+                                  - img
+                              - button "navigation-menu.tsx Reference file in chat" [ref=e2585] [cursor=pointer]:
+                                - img [ref=e2587]
+                                - generic "navigation-menu.tsx" [ref=e2589]
+                                - button "Reference file in chat" [ref=e2590]:
+                                  - img
+                              - button "pagination.tsx Reference file in chat" [ref=e2592] [cursor=pointer]:
+                                - img [ref=e2594]
+                                - generic "pagination.tsx" [ref=e2596]
+                                - button "Reference file in chat" [ref=e2597]:
+                                  - img
+                              - button "popover.tsx Reference file in chat" [ref=e2599] [cursor=pointer]:
+                                - img [ref=e2601]
+                                - generic "popover.tsx" [ref=e2603]
+                                - button "Reference file in chat" [ref=e2604]:
+                                  - img
+                              - button "progress.tsx Reference file in chat" [ref=e2606] [cursor=pointer]:
+                                - img [ref=e2608]
+                                - generic "progress.tsx" [ref=e2610]
+                                - button "Reference file in chat" [ref=e2611]:
+                                  - img
+                              - button "radio-group.tsx Reference file in chat" [ref=e2613] [cursor=pointer]:
+                                - img [ref=e2615]
+                                - generic "radio-group.tsx" [ref=e2617]
+                                - button "Reference file in chat" [ref=e2618]:
+                                  - img
+                              - button "resizable.tsx Reference file in chat" [ref=e2620] [cursor=pointer]:
+                                - img [ref=e2622]
+                                - generic "resizable.tsx" [ref=e2624]
+                                - button "Reference file in chat" [ref=e2625]:
+                                  - img
+                              - button "scroll-area.tsx Reference file in chat" [ref=e2627] [cursor=pointer]:
+                                - img [ref=e2629]
+                                - generic "scroll-area.tsx" [ref=e2631]
+                                - button "Reference file in chat" [ref=e2632]:
+                                  - img
+                              - button "select.tsx Reference file in chat" [ref=e2634] [cursor=pointer]:
+                                - img [ref=e2636]
+                                - generic "select.tsx" [ref=e2638]
+                                - button "Reference file in chat" [ref=e2639]:
+                                  - img
+                              - button "separator.tsx Reference file in chat" [ref=e2641] [cursor=pointer]:
+                                - img [ref=e2643]
+                                - generic "separator.tsx" [ref=e2645]
+                                - button "Reference file in chat" [ref=e2646]:
+                                  - img
+                              - button "sheet.tsx Reference file in chat" [ref=e2648] [cursor=pointer]:
+                                - img [ref=e2650]
+                                - generic "sheet.tsx" [ref=e2652]
+                                - button "Reference file in chat" [ref=e2653]:
+                                  - img
+                              - button "sidebar.tsx Reference file in chat" [ref=e2655] [cursor=pointer]:
+                                - img [ref=e2657]
+                                - generic "sidebar.tsx" [ref=e2659]
+                                - button "Reference file in chat" [ref=e2660]:
+                                  - img
+                              - button "skeleton.tsx Reference file in chat" [ref=e2662] [cursor=pointer]:
+                                - img [ref=e2664]
+                                - generic "skeleton.tsx" [ref=e2666]
+                                - button "Reference file in chat" [ref=e2667]:
+                                  - img
+                              - button "slider.tsx Reference file in chat" [ref=e2669] [cursor=pointer]:
+                                - img [ref=e2671]
+                                - generic "slider.tsx" [ref=e2673]
+                                - button "Reference file in chat" [ref=e2674]:
+                                  - img
+                              - button "sonner.tsx Reference file in chat" [ref=e2676] [cursor=pointer]:
+                                - img [ref=e2678]
+                                - generic "sonner.tsx" [ref=e2680]
+                                - button "Reference file in chat" [ref=e2681]:
+                                  - img
+                              - button "switch.tsx Reference file in chat" [ref=e2683] [cursor=pointer]:
+                                - img [ref=e2685]
+                                - generic "switch.tsx" [ref=e2687]
+                                - button "Reference file in chat" [ref=e2688]:
+                                  - img
+                              - button "table.tsx Reference file in chat" [ref=e2690] [cursor=pointer]:
+                                - img [ref=e2692]
+                                - generic "table.tsx" [ref=e2694]
+                                - button "Reference file in chat" [ref=e2695]:
+                                  - img
+                              - button "tabs.tsx Reference file in chat" [ref=e2697] [cursor=pointer]:
+                                - img [ref=e2699]
+                                - generic "tabs.tsx" [ref=e2701]
+                                - button "Reference file in chat" [ref=e2702]:
+                                  - img
+                              - button "textarea.tsx Reference file in chat" [ref=e2704] [cursor=pointer]:
+                                - img [ref=e2706]
+                                - generic "textarea.tsx" [ref=e2708]
+                                - button "Reference file in chat" [ref=e2709]:
+                                  - img
+                              - button "toast.tsx Reference file in chat" [ref=e2711] [cursor=pointer]:
+                                - img [ref=e2713]
+                                - generic "toast.tsx" [ref=e2715]
+                                - button "Reference file in chat" [ref=e2716]:
+                                  - img
+                              - button "toaster.tsx Reference file in chat" [ref=e2718] [cursor=pointer]:
+                                - img [ref=e2720]
+                                - generic "toaster.tsx" [ref=e2722]
+                                - button "Reference file in chat" [ref=e2723]:
+                                  - img
+                              - button "toggle-group.tsx Reference file in chat" [ref=e2725] [cursor=pointer]:
+                                - img [ref=e2727]
+                                - generic "toggle-group.tsx" [ref=e2729]
+                                - button "Reference file in chat" [ref=e2730]:
+                                  - img
+                              - button "toggle.tsx Reference file in chat" [ref=e2732] [cursor=pointer]:
+                                - img [ref=e2734]
+                                - generic "toggle.tsx" [ref=e2736]
+                                - button "Reference file in chat" [ref=e2737]:
+                                  - img
+                              - button "tooltip.tsx Reference file in chat" [ref=e2739] [cursor=pointer]:
+                                - img [ref=e2741]
+                                - generic "tooltip.tsx" [ref=e2743]
+                                - button "Reference file in chat" [ref=e2744]:
+                                  - img
+                              - button "use-toast.ts Reference file in chat" [ref=e2746] [cursor=pointer]:
+                                - img [ref=e2748]
+                                - generic "use-toast.ts" [ref=e2750]
+                                - button "Reference file in chat" [ref=e2751]:
+                                  - img
+                          - button "NavLink.tsx Reference file in chat" [ref=e2352] [cursor=pointer]:
+                            - img [ref=e2354]
+                            - generic "NavLink.tsx" [ref=e2356]
+                            - button "Reference file in chat" [ref=e2357]:
+                              - img
+                      - generic [ref=e423]:
+                        - button "data Reference directory in chat" [ref=e424] [cursor=pointer]:
+                          - img [ref=e426]
+                          - generic "data" [ref=e428]
+                          - button "Reference directory in chat" [ref=e429]:
+                            - img
+                        - button "sampleConversation.ts Reference file in chat" [ref=e2754] [cursor=pointer]:
+                          - img [ref=e2756]
+                          - generic "sampleConversation.ts" [ref=e2758]
+                          - button "Reference file in chat" [ref=e2759]:
+                            - img
+                      - generic [ref=e430]:
+                        - button "hooks Reference directory in chat" [ref=e431] [cursor=pointer]:
+                          - img [ref=e433]
+                          - generic "hooks" [ref=e435]
+                          - button "Reference directory in chat" [ref=e436]:
+                            - img
+                        - generic [ref=e2760]:
+                          - button "use-mobile.tsx Reference file in chat" [ref=e2762] [cursor=pointer]:
+                            - img [ref=e2764]
+                            - generic "use-mobile.tsx" [ref=e2766]
+                            - button "Reference file in chat" [ref=e2767]:
+                              - img
+                          - button "use-toast.ts Reference file in chat" [ref=e2769] [cursor=pointer]:
+                            - img [ref=e2771]
+                            - generic "use-toast.ts" [ref=e2773]
+                            - button "Reference file in chat" [ref=e2774]:
+                              - img
+                          - button "useConversationAnalysis.ts Reference file in chat" [ref=e2776] [cursor=pointer]:
+                            - img [ref=e2778]
+                            - generic "useConversationAnalysis.ts" [ref=e2780]
+                            - button "Reference file in chat" [ref=e2781]:
+                              - img
+                      - generic [ref=e437]:
+                        - button "integrations/supabase Reference directory in chat" [ref=e438] [cursor=pointer]:
+                          - img [ref=e440]
+                          - generic "integrations/supabase" [ref=e442]
+                          - button "Reference directory in chat" [ref=e443]:
+                            - img
+                        - generic [ref=e2782]:
+                          - button "client.ts Reference file in chat" [ref=e2784] [cursor=pointer]:
+                            - img [ref=e2786]
+                            - generic "client.ts" [ref=e2788]
+                            - button "Reference file in chat" [ref=e2789]:
+                              - img
+                          - button "types.ts Reference file in chat" [ref=e2791] [cursor=pointer]:
+                            - img [ref=e2793]
+                            - generic "types.ts" [ref=e2795]
+                            - button "Reference file in chat" [ref=e2796]:
+                              - img
+                      - generic [ref=e444]:
+                        - button "lib Reference directory in chat" [ref=e445] [cursor=pointer]:
+                          - img [ref=e447]
+                          - generic "lib" [ref=e449]
+                          - button "Reference directory in chat" [ref=e450]:
+                            - img
+                        - button "utils.ts Reference file in chat" [ref=e2799] [cursor=pointer]:
+                          - img [ref=e2801]
+                          - generic "utils.ts" [ref=e2803]
+                          - button "Reference file in chat" [ref=e2804]:
+                            - img
+                      - generic [ref=e451]:
+                        - button "pages Reference directory in chat" [ref=e452] [cursor=pointer]:
+                          - img [ref=e454]
+                          - generic "pages" [ref=e456]
+                          - button "Reference directory in chat" [ref=e457]:
+                            - img
+                        - generic [ref=e2805]:
+                          - button "Index.tsx Reference file in chat" [ref=e2807] [cursor=pointer]:
+                            - img [ref=e2809]
+                            - generic "Index.tsx" [ref=e2811]
+                            - button "Reference file in chat" [ref=e2812]:
+                              - img
+                          - button "NotFound.tsx Reference file in chat" [ref=e2814] [cursor=pointer]:
+                            - img [ref=e2816]
+                            - generic "NotFound.tsx" [ref=e2818]
+                            - button "Reference file in chat" [ref=e2819]:
+                              - img
+                      - generic [ref=e458]:
+                        - button "test Reference directory in chat" [ref=e459] [cursor=pointer]:
+                          - img [ref=e461]
+                          - generic "test" [ref=e463]
+                          - button "Reference directory in chat" [ref=e464]:
+                            - img
+                        - generic [ref=e2820]:
+                          - button "example.test.ts Reference file in chat" [active] [ref=e2822] [cursor=pointer]:
+                            - img [ref=e2824]
+                            - generic "example.test.ts" [ref=e2826]
+                            - button "Reference file in chat" [ref=e2827]:
+                              - img
+                          - button "setup.ts Reference file in chat" [ref=e2829] [cursor=pointer]:
+                            - img [ref=e2831]
+                            - generic "setup.ts" [ref=e2833]
+                            - button "Reference file in chat" [ref=e2834]:
+                              - img
+                      - generic [ref=e465]:
+                        - button "types Reference directory in chat" [ref=e466] [cursor=pointer]:
+                          - img [ref=e468]
+                          - generic "types" [ref=e470]
+                          - button "Reference directory in chat" [ref=e471]:
+                            - img
+                        - button "analysis.ts Reference file in chat" [ref=e2837] [cursor=pointer]:
+                          - img [ref=e2839]
+                          - generic "analysis.ts" [ref=e2841]
+                          - button "Reference file in chat" [ref=e2842]:
+                            - img
+                      - button "App.css Reference file in chat" [ref=e473] [cursor=pointer]:
+                        - img [ref=e475]
+                        - generic "App.css" [ref=e477]
+                        - button "Reference file in chat" [ref=e478]:
+                          - img
+                      - button "App.tsx Reference file in chat" [ref=e480] [cursor=pointer]:
+                        - img [ref=e482]
+                        - generic "App.tsx" [ref=e484]
+                        - button "Reference file in chat" [ref=e485]:
+                          - img
+                      - button "index.css Reference file in chat" [ref=e487] [cursor=pointer]:
+                        - img [ref=e489]
+                        - generic "index.css" [ref=e491]
+                        - button "Reference file in chat" [ref=e492]:
+                          - img
+                      - button "main.tsx Reference file in chat" [ref=e494] [cursor=pointer]:
+                        - img [ref=e496]
+                        - generic "main.tsx" [ref=e498]
+                        - button "Reference file in chat" [ref=e499]:
+                          - img
+                      - button "vite-env.d.ts Reference file in chat" [ref=e501] [cursor=pointer]:
+                        - img [ref=e503]
+                        - generic "vite-env.d.ts" [ref=e505]
+                        - button "Reference file in chat" [ref=e506]:
+                          - img
+                  - generic [ref=e507]:
+                    - button "supabase Reference directory in chat" [ref=e508] [cursor=pointer]:
+                      - img [ref=e510]
+                      - generic "supabase" [ref=e512]
+                      - button "Reference directory in chat" [ref=e513]:
+                        - img
+                    - generic [ref=e514]:
+                      - generic [ref=e515]:
+                        - button "functions/analyze-french Reference directory in chat" [ref=e516] [cursor=pointer]:
+                          - img [ref=e518]
+                          - generic "functions/analyze-french" [ref=e520]
+                          - button "Reference directory in chat" [ref=e521]:
+                            - img
+                        - button "index.ts Reference file in chat" [ref=e2845] [cursor=pointer]:
+                          - img [ref=e2847]
+                          - generic "index.ts" [ref=e2849]
+                          - button "Reference file in chat" [ref=e2850]:
+                            - img
+                      - button "config.toml Reference file in chat" [ref=e523] [cursor=pointer]:
+                        - img [ref=e525]
+                        - generic "config.toml" [ref=e527]
+                        - button "Reference file in chat" [ref=e528]:
+                          - img
+                  - button ".env Reference file in chat" [ref=e530] [cursor=pointer]:
+                    - img [ref=e532]
+                    - generic ".env" [ref=e534]
+                    - button "Reference file in chat" [ref=e535]:
+                      - img
+                  - button ".gitignore Reference file in chat" [ref=e537] [cursor=pointer]:
+                    - img [ref=e539]
+                    - generic ".gitignore" [ref=e541]
+                    - button "Reference file in chat" [ref=e542]:
+                      - img
+                  - button "components.json Reference file in chat" [ref=e544] [cursor=pointer]:
+                    - img [ref=e546]
+                    - generic "components.json" [ref=e548]
+                    - button "Reference file in chat" [ref=e549]:
+                      - img
+                  - button "eslint.config.js Reference file in chat" [ref=e551] [cursor=pointer]:
+                    - img [ref=e553]
+                    - generic "eslint.config.js" [ref=e555]
+                    - button "Reference file in chat" [ref=e556]:
+                      - img
+                  - button "index.html Reference file in chat" [ref=e558] [cursor=pointer]:
+                    - img [ref=e560]
+                    - generic "index.html" [ref=e562]
+                    - button "Reference file in chat" [ref=e563]:
+                      - img
+                  - button "package.json Reference file in chat" [ref=e565] [cursor=pointer]:
+                    - img [ref=e567]
+                    - generic "package.json" [ref=e569]
+                    - button "Reference file in chat" [ref=e570]:
+                      - img
+                  - button "postcss.config.js Reference file in chat" [ref=e572] [cursor=pointer]:
+                    - img [ref=e574]
+                    - generic "postcss.config.js" [ref=e576]
+                    - button "Reference file in chat" [ref=e577]:
+                      - img
+                  - button "README.md Reference file in chat" [ref=e579] [cursor=pointer]:
+                    - img [ref=e581]
+                    - generic "README.md" [ref=e583]
+                    - button "Reference file in chat" [ref=e584]:
+                      - img
+                  - button "tailwind.config.ts Reference file in chat" [ref=e586] [cursor=pointer]:
+                    - img [ref=e588]
+                    - generic "tailwind.config.ts" [ref=e590]
+                    - button "Reference file in chat" [ref=e591]:
+                      - img
+                  - button "tsconfig.app.json Reference file in chat" [ref=e593] [cursor=pointer]:
+                    - img [ref=e595]
+                    - generic "tsconfig.app.json" [ref=e597]
+                    - button "Reference file in chat" [ref=e598]:
+                      - img
+                  - button "tsconfig.json Reference file in chat" [ref=e600] [cursor=pointer]:
+                    - img [ref=e602]
+                    - generic "tsconfig.json" [ref=e604]
+                    - button "Reference file in chat" [ref=e605]:
+                      - img
+                  - button "tsconfig.node.json Reference file in chat" [ref=e607] [cursor=pointer]:
+                    - img [ref=e609]
+                    - generic "tsconfig.node.json" [ref=e611]
+                    - button "Reference file in chat" [ref=e612]:
+                      - img
+                  - button "vite.config.ts Reference file in chat" [ref=e614] [cursor=pointer]:
+                    - img [ref=e616]
+                    - generic "vite.config.ts" [ref=e618]
+                    - button "Reference file in chat" [ref=e619]:
+                      - img
+                  - button "vitest.config.ts Reference file in chat" [ref=e621] [cursor=pointer]:
+                    - img [ref=e623]
+                    - generic "vitest.config.ts" [ref=e625]
+                    - button "Reference file in chat" [ref=e626]:
+                      - img
+            - separator [ref=e627]
+            - generic [ref=e629]:
+              - generic [ref=e630]:
+                - tablist [ref=e632]:
+                  - tab "src/pages/Index.tsx" [ref=e633] [cursor=pointer]:
+                    - text: src/pages/Index.tsx
+                    - button [ref=e635]:
+                      - img
+                  - tab ".env" [ref=e844] [cursor=pointer]:
+                    - text: .env
+                    - button [ref=e846]:
+                      - img
+                  - tab ".gitignore" [ref=e861] [cursor=pointer]:
+                    - text: .gitignore
+                    - button [ref=e863]:
+                      - img
+                  - tab "components.json" [ref=e920] [cursor=pointer]:
+                    - text: components.json
+                    - button [ref=e922]:
+                      - img
+                  - tab "eslint.config.js" [ref=e971] [cursor=pointer]:
+                    - text: eslint.config.js
+                    - button [ref=e973]:
+                      - img
+                  - tab "index.html" [ref=e1034] [cursor=pointer]:
+                    - text: index.html
+                    - button [ref=e1036]:
+                      - img
+                  - tab "package.json" [ref=e1097] [cursor=pointer]:
+                    - text: package.json
+                    - button [ref=e1099]:
+                      - img
+                  - tab "postcss.config.js" [ref=e1288] [cursor=pointer]:
+                    - text: postcss.config.js
+                    - button [ref=e1290]:
+                      - img
+                  - tab "README.md" [ref=e1311] [cursor=pointer]:
+                    - text: README.md
+                    - button [ref=e1313]:
+                      - img
+                  - tab "tailwind.config.ts" [ref=e1468] [cursor=pointer]:
+                    - text: tailwind.config.ts
+                    - button [ref=e1470]:
+                      - img
+                  - tab "tsconfig.app.json" [ref=e1666] [cursor=pointer]:
+                    - text: tsconfig.app.json
+                    - button [ref=e1668]:
+                      - img
+                  - tab "tsconfig.json" [ref=e1739] [cursor=pointer]:
+                    - text: tsconfig.json
+                    - button [ref=e1741]:
+                      - img
+                  - tab "tsconfig.node.json" [ref=e1782] [cursor=pointer]:
+                    - text: tsconfig.node.json
+                    - button [ref=e1784]:
+                      - img
+                  - tab "vite.config.ts" [ref=e1837] [cursor=pointer]:
+                    - text: vite.config.ts
+                    - button [ref=e1839]:
+                      - img
+                  - tab "vitest.config.ts" [ref=e1890] [cursor=pointer]:
+                    - text: vitest.config.ts
+                    - button [ref=e1892]:
+                      - img
+                  - tab "src/App.css" [ref=e1933] [cursor=pointer]:
+                    - text: src/App.css
+                    - button [ref=e1935]:
+                      - img
+                  - tab "src/App.tsx" [ref=e2028] [cursor=pointer]:
+                    - text: src/App.tsx
+                    - button [ref=e2030]:
+                      - img
+                  - tab "src/index.css" [ref=e2093] [cursor=pointer]:
+                    - text: src/index.css
+                    - button [ref=e2095]:
+                      - img
+                  - tab "src/main.tsx" [ref=e2291] [cursor=pointer]:
+                    - text: src/main.tsx
+                    - button [ref=e2293]:
+                      - img
+                  - tab "src/vite-env.d.ts" [ref=e2312] [cursor=pointer]:
+                    - text: src/vite-env.d.ts
+                    - button [ref=e2314]:
+                      - img
+                  - tab "supabase/config.toml" [ref=e2325] [cursor=pointer]:
+                    - text: supabase/config.toml
+                    - button [ref=e2327]:
+                      - img
+                  - tab "src/components/conversation/BreakdownPanel.tsx" [ref=e2851] [cursor=pointer]:
+                    - text: src/components/conversation/BreakdownPanel.tsx
+                    - button [ref=e2853]:
+                      - img
+                  - tab "src/components/conversation/ConversationList.tsx" [ref=e3049] [cursor=pointer]:
+                    - text: src/components/conversation/ConversationList.tsx
+                    - button [ref=e3051]:
+                      - img
+                  - tab "src/components/conversation/ConversationSidebar.tsx" [ref=e3136] [cursor=pointer]:
+                    - text: src/components/conversation/ConversationSidebar.tsx
+                    - button [ref=e3138]:
+                      - img
+                  - tab "src/components/conversation/Header.tsx" [ref=e3283] [cursor=pointer]:
+                    - text: src/components/conversation/Header.tsx
+                    - button [ref=e3285]:
+                      - img
+                  - tab "src/components/conversation/HighlightedText.tsx" [ref=e3378] [cursor=pointer]:
+                    - text: src/components/conversation/HighlightedText.tsx
+                    - button [ref=e3380]:
+                      - img
+                  - tab "src/components/conversation/Legend.tsx" [ref=e3576] [cursor=pointer]:
+                    - text: src/components/conversation/Legend.tsx
+                    - button [ref=e3578]:
+                      - img
+                  - tab "src/components/conversation/MessageBubble.tsx" [ref=e3637] [cursor=pointer]:
+                    - text: src/components/conversation/MessageBubble.tsx
+                    - button [ref=e3639]:
+                      - img
+                  - tab "src/components/NavLink.tsx" [ref=e3784] [cursor=pointer]:
+                    - text: src/components/NavLink.tsx
+                    - button [ref=e3786]:
+                      - img
+                  - tab "src/data/sampleConversation.ts" [ref=e3851] [cursor=pointer]:
+                    - text: src/data/sampleConversation.ts
+                    - button [ref=e3853]:
+                      - img
+                  - tab "src/hooks/use-mobile.tsx" [ref=e4053] [cursor=pointer]:
+                    - text: src/hooks/use-mobile.tsx
+                    - button [ref=e4055]:
+                      - img
+                  - tab "src/hooks/use-toast.ts" [ref=e4102] [cursor=pointer]:
+                    - text: src/hooks/use-toast.ts
+                    - button [ref=e4104]:
+                      - img
+                  - tab "src/hooks/useConversationAnalysis.ts" [ref=e4300] [cursor=pointer]:
+                    - text: src/hooks/useConversationAnalysis.ts
+                    - button [ref=e4302]:
+                      - img
+                  - tab "src/integrations/supabase/client.ts" [ref=e4395] [cursor=pointer]:
+                    - text: src/integrations/supabase/client.ts
+                    - button [ref=e4397]:
+                      - img
+                  - tab "src/integrations/supabase/types.ts" [ref=e4438] [cursor=pointer]:
+                    - text: src/integrations/supabase/types.ts
+                    - button [ref=e4440]:
+                      - img
+                  - tab "src/lib/utils.ts" [ref=e4636] [cursor=pointer]:
+                    - text: src/lib/utils.ts
+                    - button [ref=e4638]:
+                      - img
+                  - tab "src/pages/NotFound.tsx" [ref=e4659] [cursor=pointer]:
+                    - text: src/pages/NotFound.tsx
+                    - button [ref=e4661]:
+                      - img
+                  - tab "src/test/example.test.ts" [selected] [ref=e4718] [cursor=pointer]:
+                    - text: src/test/example.test.ts
+                    - button [ref=e4720]:
+                      - img
+                - generic [ref=e636]:
+                  - button "Reference file in chat" [ref=e637] [cursor=pointer]:
+                    - img
+                  - button "Copy file content" [ref=e638] [cursor=pointer]:
+                    - generic [ref=e639]:
+                      - img [ref=e640]
+                      - img [ref=e642]
+                  - button "Download file" [ref=e644] [cursor=pointer]:
+                    - generic [ref=e645]:
+                      - img
+                      - img
+              - generic [ref=e4723]:
+                - generic [ref=e4725]:
+                  - generic [ref=e4726]: "1"
+                  - generic [ref=e4727]: "2"
+                  - generic [ref=e4728]: "3"
+                  - generic [ref=e4729]: "4"
+                  - generic [ref=e4730]: "5"
+                  - generic [ref=e4731]: "6"
+                  - generic [ref=e4732]: "7"
+                  - generic [ref=e4733]: "8"
+                - textbox [ref=e4734]:
+                  - generic [ref=e4735]: "import { describe, it, expect } from \"vitest\";"
+                  - generic [ref=e4737]: "describe(\"example\", () => {"
+                  - generic [ref=e4738]: "it(\"should pass\", () => {"
+                  - generic [ref=e4739]: expect(true).toBe(true);
+                  - generic [ref=e4740]: "});"
+                  - generic [ref=e4741]: "});"
+    - region "Notifications alt+T"
+  - alert [ref=e843]

@@ -1,0 +1,6 @@
+[    3338ms] [WARNING] Unrecognized feature: 'vr'. @ https://cmp.osano.com/c4tV9kkjQq/75104c2a-3248-4552-88d8-ceac5c3f3cc2/osano.js?variant=three&language=en:1
+[    3339ms] [WARNING] Unrecognized feature: 'ambient-light-sensor'. @ https://cmp.osano.com/c4tV9kkjQq/75104c2a-3248-4552-88d8-ceac5c3f3cc2/osano.js?variant=three&language=en:1
+[    3339ms] [WARNING] Unrecognized feature: 'battery'. @ https://cmp.osano.com/c4tV9kkjQq/75104c2a-3248-4552-88d8-ceac5c3f3cc2/osano.js?variant=three&language=en:1
+[    3352ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ https://cmp.osano.com/c4tV9kkjQq/75104c2a-3248-4552-88d8-ceac5c3f3cc2/osano.js?variant=three&language=en:1
+[    4660ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://b4110a19-07c1-4e5f-b9fe-a24bf1c53f25.lovableproject.com/_sandbox/dev-server:0
+[    5425ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.gpteng.co/lovable.js:0

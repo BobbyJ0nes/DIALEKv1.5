@@ -1,0 +1,2231 @@
+- generic [active] [ref=e1]:
+  - link "Jump to content" [ref=e2] [cursor=pointer]:
+    - /url: "#bodyContent"
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - navigation "Site" [ref=e6]:
+        - generic "Main menu" [ref=e7]:
+          - button "Main menu" [ref=e8] [cursor=pointer]
+          - generic [ref=e11]: Main menu
+      - link "Wikipedia The Free Encyclopedia" [ref=e12] [cursor=pointer]:
+        - /url: /wiki/Main_Page
+        - generic [ref=e13]:
+          - img "Wikipedia" [ref=e14]
+          - img "The Free Encyclopedia" [ref=e15]
+    - generic [ref=e16]:
+      - search [ref=e17]:
+        - generic [ref=e20]:
+          - searchbox "Search Wikipedia" [ref=e23]
+          - button "Search" [ref=e25]
+      - navigation "Personal tools" [ref=e26]:
+        - list [ref=e30]:
+          - listitem [ref=e31]:
+            - link "Donate" [ref=e32] [cursor=pointer]:
+              - /url: https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en
+          - listitem [ref=e33]:
+            - link "Create account" [ref=e34] [cursor=pointer]:
+              - /url: /w/index.php?title=Special:CreateAccount&returnto=%22Hello%2C+World%21%22+program
+          - listitem [ref=e35]:
+            - link "Log in" [ref=e36] [cursor=pointer]:
+              - /url: /w/index.php?title=Special:UserLogin&returnto=%22Hello%2C+World%21%22+program
+  - generic [ref=e38]:
+    - navigation "Contents" [ref=e42]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - heading "Contents" [level=2] [ref=e46]
+          - button "hide" [ref=e47] [cursor=pointer]
+        - list [ref=e48]:
+          - listitem [ref=e49]:
+            - link "(Top)" [ref=e50] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e51]: (Top)
+          - listitem [ref=e52]:
+            - link "History" [ref=e53] [cursor=pointer]:
+              - /url: "#History"
+              - generic [ref=e54]: History
+            - list
+          - listitem [ref=e55]:
+            - link "Variations" [ref=e56] [cursor=pointer]:
+              - /url: "#Variations"
+              - generic [ref=e57]: Variations
+            - list
+          - listitem [ref=e58]:
+            - link "Time to Hello World" [ref=e59] [cursor=pointer]:
+              - /url: "#Time_to_Hello_World"
+              - generic [ref=e60]: Time to Hello World
+            - list
+          - listitem [ref=e61]:
+            - link "Wikipedia articles containing \"Hello, World!\" programs" [ref=e62] [cursor=pointer]:
+              - /url: "#Wikipedia_articles_containing_\"Hello,_World!\"_programs"
+              - generic [ref=e63]: Wikipedia articles containing "Hello, World!" programs
+            - list
+          - listitem [ref=e64]:
+            - link "See also" [ref=e65] [cursor=pointer]:
+              - /url: "#See_also"
+              - generic [ref=e66]: See also
+            - list
+          - listitem [ref=e67]:
+            - link "References" [ref=e68] [cursor=pointer]:
+              - /url: "#References"
+              - generic [ref=e69]: References
+            - list
+          - listitem [ref=e70]:
+            - link "External links" [ref=e71] [cursor=pointer]:
+              - /url: "#External_links"
+              - generic [ref=e72]: External links
+            - list
+    - main [ref=e74]:
+      - generic [ref=e75]:
+        - heading "\"Hello, World!\" program" [level=1] [ref=e76]
+        - generic [ref=e77]:
+          - button "Go to an article in another language. Available in 71 languages" [ref=e78] [cursor=pointer]
+          - generic [ref=e81]: 71 languages
+      - generic [ref=e83]:
+        - navigation "Namespaces" [ref=e85]:
+          - generic [ref=e86]:
+            - generic:
+              - list:
+                - listitem [ref=e87]:
+                  - link "Article" [ref=e88] [cursor=pointer]:
+                    - /url: /wiki/%22Hello,_World!%22_program
+                    - generic [ref=e89]: Article
+                - listitem [ref=e90]:
+                  - link "Talk" [ref=e91] [cursor=pointer]:
+                    - /url: /wiki/Talk:%22Hello,_World!%22_program
+                    - generic [ref=e92]: Talk
+        - generic [ref=e93]:
+          - navigation "Views" [ref=e94]:
+            - generic [ref=e95]:
+              - generic:
+                - list:
+                  - listitem [ref=e96]:
+                    - link "Read" [ref=e97] [cursor=pointer]:
+                      - /url: /wiki/%22Hello,_World!%22_program
+                      - generic [ref=e98]: Read
+                  - listitem [ref=e99]:
+                    - link "Edit" [ref=e100] [cursor=pointer]:
+                      - /url: /w/index.php?title=%22Hello,_World!%22_program&action=edit
+                      - generic [ref=e101]: Edit
+                  - listitem [ref=e102]:
+                    - link "View history" [ref=e103] [cursor=pointer]:
+                      - /url: /w/index.php?title=%22Hello,_World!%22_program&action=history
+                      - generic [ref=e104]: View history
+          - navigation "Page tools" [ref=e105]:
+            - generic [ref=e106]:
+              - button "Tools" [ref=e107] [cursor=pointer]
+              - generic [ref=e109] [cursor=pointer]: Tools
+      - navigation "Appearance" [ref=e112]:
+        - generic [ref=e114]:
+          - generic [ref=e115]:
+            - generic [ref=e116]: Appearance
+            - button "hide" [ref=e117] [cursor=pointer]
+          - generic [ref=e118]:
+            - generic [ref=e119]: Birthday mode (Baby Globe)
+            - list [ref=e121]:
+              - listitem [ref=e122]:
+                - generic [ref=e123]:
+                  - generic [ref=e124]:
+                    - generic [ref=e125]:
+                      - radio "Disabled" [ref=e126]
+                      - generic [ref=e129]: Disabled
+                    - generic [ref=e130]:
+                      - radio "Enabled" [checked] [ref=e131]
+                      - generic [ref=e134]: Enabled
+                  - link "Learn more about Birthday mode" [ref=e136] [cursor=pointer]:
+                    - /url: https://wikimediafoundation.org/wikipedia25/wikipedia-mascot/?utm_campaign=wpam&utm_source=wpam&utm_medium=wpamen
+          - generic [ref=e137]:
+            - generic [ref=e138]: Text
+            - list [ref=e140]:
+              - listitem [ref=e141]:
+                - generic [ref=e143]:
+                  - generic [ref=e144]:
+                    - radio "Small" [ref=e145]
+                    - generic [ref=e148]: Small
+                  - generic [ref=e149]:
+                    - radio "Standard" [checked] [ref=e150]
+                    - generic [ref=e153]: Standard
+                  - generic [ref=e154]:
+                    - radio "Large" [ref=e155]
+                    - generic [ref=e158]: Large
+          - generic [ref=e159]:
+            - generic [ref=e160]: Width
+            - list [ref=e162]:
+              - listitem [ref=e163]:
+                - generic [ref=e165]:
+                  - generic [ref=e166]:
+                    - radio "Standard" [checked] [ref=e167]
+                    - generic [ref=e170]: Standard
+                  - generic [ref=e171]:
+                    - radio "Wide" [ref=e172]
+                    - generic [ref=e175]: Wide
+          - generic [ref=e176]:
+            - generic [ref=e177]:
+              - text: Color
+              - generic [ref=e178]: (beta)
+            - list [ref=e180]:
+              - listitem [ref=e181]:
+                - generic [ref=e183]:
+                  - generic [ref=e184]:
+                    - radio "Automatic" [ref=e185]
+                    - generic [ref=e188]: Automatic
+                  - generic [ref=e189]:
+                    - radio "Light" [checked] [ref=e190]
+                    - generic [ref=e193]: Light
+                  - generic [ref=e194]:
+                    - radio "Dark" [ref=e195]
+                    - generic [ref=e198]: Dark
+      - generic "\"Hello, World!\" program" [ref=e199]:
+        - generic [ref=e201]: From Wikipedia, the free encyclopedia
+        - generic [ref=e203]:
+          - note [ref=e204]:
+            - text: "\"Hello, World\" and \"Helloworld\" redirect here. For other uses, see"
+            - link "Hello World (disambiguation)" [ref=e205] [cursor=pointer]:
+              - /url: /wiki/Hello_World_(disambiguation)
+            - text: .
+          - paragraph [ref=e206]:
+            - text: A "Hello, World!" program is usually a simple
+            - link "computer program" [ref=e207] [cursor=pointer]:
+              - /url: /wiki/Computer_program
+            - text: that displays on the screen (often the
+            - link "console" [ref=e208] [cursor=pointer]:
+              - /url: /wiki/Console_application
+            - text: ) a message similar to "Hello, World!". A small piece of code in most
+            - link "general-purpose programming languages" [ref=e209] [cursor=pointer]:
+              - /url: /wiki/General-purpose_programming_language
+            - text: ", this program is used to illustrate a language's basic"
+            - link "syntax" [ref=e210] [cursor=pointer]:
+              - /url: /wiki/Syntax_(programming_languages)
+            - text: . Such a program is often the first written by a student of a new programming language,
+            - superscript [ref=e211]:
+              - link "[1]" [ref=e212] [cursor=pointer]:
+                - /url: "#cite_note-1"
+            - text: but it can also be used as a
+            - link "sanity check" [ref=e213] [cursor=pointer]:
+              - /url: /wiki/Sanity_check
+            - text: to ensure that the
+            - link "computer software" [ref=e214] [cursor=pointer]:
+              - /url: /wiki/Computer_software
+            - text: intended to
+            - link "compile" [ref=e215] [cursor=pointer]:
+              - /url: /wiki/Compiler
+            - text: or run
+            - link "source code" [ref=e216] [cursor=pointer]:
+              - /url: /wiki/Source_code
+            - text: is correctly installed, and that its operator understands how to use it.
+          - generic [ref=e217]:
+            - heading "History" [level=2] [ref=e218]
+            - generic [ref=e219]:
+              - text: "["
+              - link "edit" [ref=e220] [cursor=pointer]:
+                - /url: /w/index.php?title=%22Hello,_World!%22_program&action=edit&section=1
+              - text: "]"
+          - figure "\"Hello, World!\" program handwritten in the C language and signed by Brian Kernighan (1978)" [ref=e221]:
+            - link [ref=e222] [cursor=pointer]:
+              - /url: /wiki/File:Hello_World_Brian_Kernighan_1978.jpg
+              - img [ref=e223]
+            - generic [ref=e224]:
+              - text: "\"Hello, World!\" program handwritten in the"
+              - link "C language" [ref=e225] [cursor=pointer]:
+                - /url: /wiki/C_(programming_language)
+              - text: and signed by
+              - link "Brian Kernighan" [ref=e226] [cursor=pointer]:
+                - /url: /wiki/Brian_Kernighan
+              - text: (1978)
+          - paragraph [ref=e227]:
+            - text: While several small test programs have existed since the development of programmable
+            - link "computers" [ref=e228] [cursor=pointer]:
+              - /url: /wiki/Computer
+            - text: ", the tradition of using the phrase \"Hello, World!\" as a test message was influenced by an example program in the 1978 book"
+            - link "The C Programming Language" [ref=e230] [cursor=pointer]:
+              - /url: /wiki/The_C_Programming_Language
+            - text: ","
+            - superscript [ref=e231]:
+              - link "[2]" [ref=e232] [cursor=pointer]:
+                - /url: "#cite_note-2"
+            - text: with likely earlier use in
+            - link "BCPL" [ref=e233] [cursor=pointer]:
+              - /url: /wiki/BCPL
+            - text: . The example program from the book prints "hello, world", and was inherited from a 1974
+            - link "Bell Laboratories" [ref=e234] [cursor=pointer]:
+              - /url: /wiki/Bell_Labs
+            - text: internal memorandum by
+            - link "Brian Kernighan" [ref=e235] [cursor=pointer]:
+              - /url: /wiki/Brian_Kernighan
+            - text: ", Programming in C: A Tutorial:"
+            - superscript [ref=e236]:
+              - link "[3]" [ref=e237] [cursor=pointer]:
+                - /url: "#cite_note-ctut-3"
+          - paragraph [ref=e238]
+          - generic [ref=e240]: "main( ) { printf(\"hello, world\"); }"
+          - paragraph [ref=e241]:
+            - text: In the above example, the main( )
+            - link "function" [ref=e242] [cursor=pointer]:
+              - /url: /wiki/Subroutine
+            - text: defines where the program
+            - link "should start executing" [ref=e243] [cursor=pointer]:
+              - /url: /wiki/Entry_point
+            - text: . The function body consists of a single
+            - link "statement" [ref=e244] [cursor=pointer]:
+              - /url: /wiki/Statement_(computer_science)
+            - text: ", a call to the printf() function, which stands for \"print formatted\"; it outputs to the"
+            - link "console" [ref=e245] [cursor=pointer]:
+              - /url: /wiki/Console_application
+            - text: whatever is passed to it as the
+            - link "parameter" [ref=e246] [cursor=pointer]:
+              - /url: /wiki/Parameter_(computer_programming)
+            - text: ", in this case the"
+            - link "string" [ref=e247] [cursor=pointer]:
+              - /url: /wiki/String_(computer_science)
+            - text: "\"hello, world\"."
+          - paragraph [ref=e248]:
+            - text: The C-language version was preceded by Kernighan's own 1972
+            - generic [ref=e249]:
+              - text: A Tutorial Introduction to the Language
+              - link "B" [ref=e250] [cursor=pointer]:
+                - /url: /wiki/B_(programming_language)
+            - text: ","
+            - superscript [ref=e251]:
+              - link "[4]" [ref=e252] [cursor=pointer]:
+                - /url: "#cite_note-langb-4"
+            - text: "where the first known version of the program is found in an example used to illustrate external variables:"
+          - generic [ref=e254]: "main( ) { extrn a, b, c; putchar(a); putchar(b); putchar(c); putchar('!*n'); } a 'hell'; b 'o, w'; c 'orld';"
+          - paragraph [ref=e255]:
+            - text: The program above prints
+            - generic [ref=e256]: hello, world!
+            - text: on the terminal, including a
+            - link "newline" [ref=e257] [cursor=pointer]:
+              - /url: /wiki/Newline
+            - text: character. The phrase is divided into multiple variables because in
+            - link "B" [ref=e258] [cursor=pointer]:
+              - /url: /wiki/B_(programming_language)
+            - text: ", a character constant is limited to four"
+            - link "ASCII" [ref=e259] [cursor=pointer]:
+              - /url: /wiki/ASCII
+            - text: characters. The previous example in the tutorial printed
+            - generic [ref=e260]: hi!
+            - text: on the terminal, and the phrase
+            - generic [ref=e261]: hello, world!
+            - text: was introduced as a slightly longer greeting that required several character constants for its expression.
+          - paragraph [ref=e262]:
+            - text: The
+            - link "Jargon File" [ref=e263] [cursor=pointer]:
+              - /url: /wiki/Jargon_File
+            - text: reports that "hello, world" instead originated in 1967 with the language
+            - link "BCPL" [ref=e264] [cursor=pointer]:
+              - /url: /wiki/BCPL
+            - text: .
+            - superscript [ref=e265]:
+              - link "[5]" [ref=e266] [cursor=pointer]:
+                - /url: "#cite_note-5"
+            - text: Outside computing, use of the exact phrase began over a decade prior; it was the
+            - link "catchphrase" [ref=e267] [cursor=pointer]:
+              - /url: /wiki/Catchphrase
+            - text: of New York radio disc jockey
+            - link "William B. Williams" [ref=e268] [cursor=pointer]:
+              - /url: /wiki/William_B._Williams_(DJ)
+            - text: beginning in the 1950s.
+            - superscript [ref=e269]:
+              - link "[6]" [ref=e270] [cursor=pointer]:
+                - /url: "#cite_note-nytobit-6"
+          - generic [ref=e271]:
+            - heading "Variations" [level=2] [ref=e272]
+            - generic [ref=e273]:
+              - text: "["
+              - link "edit" [ref=e274] [cursor=pointer]:
+                - /url: /w/index.php?title=%22Hello,_World!%22_program&action=edit&section=2
+              - text: "]"
+          - figure "A \"Hello, World!\" program running on Sony's PlayStation Portable as a proof of concept" [ref=e275]:
+            - link [ref=e276] [cursor=pointer]:
+              - /url: /wiki/File:PSP-Homebrew.jpeg
+              - img [ref=e277]
+            - generic [ref=e278]:
+              - text: A "Hello, World!" program running on Sony's
+              - link "PlayStation Portable" [ref=e279] [cursor=pointer]:
+                - /url: /wiki/PlayStation_Portable_homebrew
+              - text: as a
+              - link "proof of concept" [ref=e280] [cursor=pointer]:
+                - /url: /wiki/Proof_of_concept
+          - paragraph [ref=e281]:
+            - text: "\"Hello, World!\" programs vary in complexity between different languages. In some languages, particularly"
+            - link "scripting languages" [ref=e282] [cursor=pointer]:
+              - /url: /wiki/Scripting_language
+            - text: ", the \"Hello, World!\" program can be written as one statement, while in others (more so many"
+            - link "low-level languages" [ref=e283] [cursor=pointer]:
+              - /url: /wiki/Low-level_programming_language
+            - text: ) many more statements can be required. For example, in
+            - link "Python" [ref=e284] [cursor=pointer]:
+              - /url: /wiki/Python_(programming_language)
+            - text: ", to print the string"
+            - generic [ref=e285]: Hello, World!
+            - text: followed by a newline, one only needs to write
+            - code [ref=e286]: print("Hello, World!")
+            - text: . In contrast, the equivalent code in
+            - link "C++" [ref=e287] [cursor=pointer]:
+              - /url: /wiki/C%2B%2B
+            - superscript [ref=e288]:
+              - link "[7]" [ref=e289] [cursor=pointer]:
+                - /url: "#cite_note-7"
+            - text: requires the import of the
+            - link "C++ standard library" [ref=e290] [cursor=pointer]:
+              - /url: /wiki/C%2B%2B_standard_library
+            - text: ", the declaration of an"
+            - link "entry point" [ref=e291] [cursor=pointer]:
+              - /url: /wiki/Entry_point
+            - text: (main function), and a call to print a line of text to the standard output stream.
+          - figure "Computer numerical control (CNC) machining test in poly(methyl methacrylate) (Perspex)" [ref=e292]:
+            - link [ref=e293] [cursor=pointer]:
+              - /url: /wiki/File:CNC_Hello_World.jpg
+              - img [ref=e294]
+            - generic [ref=e295]:
+              - text: Computer
+              - link "numerical control" [ref=e296] [cursor=pointer]:
+                - /url: /wiki/Numerical_control
+              - text: (CNC) machining test in
+              - link "poly(methyl methacrylate)" [ref=e297] [cursor=pointer]:
+                - /url: /wiki/Poly(methyl_methacrylate)
+              - text: (Perspex)
+          - paragraph [ref=e298]:
+            - text: The phrase "Hello, World!" has seen various deviations in casing and punctuation, such as "hello world" which lacks the capitalization of the leading H and W, and the presence of the comma or exclamation mark. Some devices limit the format to specific variations, such as all-capitalized versions on systems that support only capital letters, while some
+            - link "esoteric programming languages" [ref=e299] [cursor=pointer]:
+              - /url: /wiki/Esoteric_programming_language
+            - text: may have to print a slightly modified string. Other human languages have been used as the output; for example, a tutorial for the
+            - link "Go language" [ref=e300] [cursor=pointer]:
+              - /url: /wiki/Go_(programming_language)
+            - text: emitted both English and Chinese or Japanese characters, demonstrating the language's built-in
+            - link "Unicode" [ref=e301] [cursor=pointer]:
+              - /url: /wiki/Unicode
+            - text: support.
+            - superscript [ref=e302]:
+              - link "[8]" [ref=e303] [cursor=pointer]:
+                - /url: "#cite_note-8"
+            - text: Another notable example is the
+            - link "Rust language" [ref=e304] [cursor=pointer]:
+              - /url: /wiki/Rust_(programming_language)
+            - text: ", whose management system automatically inserts a \"Hello, World\" program when creating new projects."
+          - figure "A \"Hello, World!\" message being displayed through long-exposure light painting with a moving strip of light-emitting diodes (LEDs)" [ref=e305]:
+            - link [ref=e306] [cursor=pointer]:
+              - /url: /wiki/File:HelloWorld_Maktivism_ComputerProgramming_LEDs.jpg
+              - img [ref=e307]
+            - generic [ref=e308]:
+              - text: A "Hello, World!" message being displayed through long-exposure
+              - link "light painting" [ref=e309] [cursor=pointer]:
+                - /url: /wiki/Light_painting
+              - text: with a moving strip of
+              - link "light-emitting diodes" [ref=e310] [cursor=pointer]:
+                - /url: /wiki/Light-emitting_diode
+              - text: (LEDs)
+          - paragraph [ref=e311]:
+            - text: Some languages change the function of the "Hello, World!" program while maintaining the spirit of demonstrating a simple example.
+            - link "Functional programming" [ref=e312] [cursor=pointer]:
+              - /url: /wiki/Functional_programming
+            - text: languages, such as
+            - link "Lisp" [ref=e313] [cursor=pointer]:
+              - /url: /wiki/Lisp_(programming_language)
+            - text: ","
+            - link "ML" [ref=e314] [cursor=pointer]:
+              - /url: /wiki/ML_(programming_language)
+            - text: ", and"
+            - link "Haskell" [ref=e315] [cursor=pointer]:
+              - /url: /wiki/Haskell
+            - text: ", tend to substitute a"
+            - link "factorial" [ref=e316] [cursor=pointer]:
+              - /url: /wiki/Factorial
+            - text: program for "Hello, World!", as functional programming emphasizes recursive techniques, whereas the original examples emphasize I/O, which violates the spirit of pure functional programming by producing
+            - link "side effects" [ref=e317] [cursor=pointer]:
+              - /url: /wiki/Side_effect_(computer_science)
+            - text: . Languages otherwise able to print "Hello, World!" (
+            - link "assembly language" [ref=e318] [cursor=pointer]:
+              - /url: /wiki/Assembly_language
+            - text: ","
+            - link "C" [ref=e319] [cursor=pointer]:
+              - /url: /wiki/C_(programming_language)
+            - text: ","
+            - link "VHDL" [ref=e320] [cursor=pointer]:
+              - /url: /wiki/VHDL
+            - text: ) may also be used in
+            - link "embedded systems" [ref=e321] [cursor=pointer]:
+              - /url: /wiki/Embedded_system
+            - text: ", where text output is either difficult (requiring added components or communication with another computer) or nonexistent. For devices such as"
+            - link "microcontrollers" [ref=e322] [cursor=pointer]:
+              - /url: /wiki/Microcontroller
+            - text: ","
+            - link "field-programmable gate arrays" [ref=e323] [cursor=pointer]:
+              - /url: /wiki/Field-programmable_gate_array
+            - text: ", and"
+            - link "complex programmable logic devices" [ref=e324] [cursor=pointer]:
+              - /url: /wiki/Complex_programmable_logic_device
+            - text: (CPLDs), "Hello, World!" may thus be substituted with a blinking
+            - link "light-emitting diode" [ref=e325] [cursor=pointer]:
+              - /url: /wiki/Light-emitting_diode
+            - text: (LED), which demonstrates timing and interaction between components.
+            - superscript [ref=e326]:
+              - link "[9]" [ref=e327] [cursor=pointer]:
+                - /url: "#cite_note-9"
+            - superscript [ref=e328]:
+              - link "[10]" [ref=e329] [cursor=pointer]:
+                - /url: "#cite_note-10"
+            - superscript [ref=e330]:
+              - link "[11]" [ref=e331] [cursor=pointer]:
+                - /url: "#cite_note-11"
+            - superscript [ref=e332]:
+              - link "[12]" [ref=e333] [cursor=pointer]:
+                - /url: "#cite_note-12"
+            - superscript [ref=e334]:
+              - link "[13]" [ref=e335] [cursor=pointer]:
+                - /url: "#cite_note-13"
+          - paragraph [ref=e336]:
+            - text: The
+            - link "Debian" [ref=e337] [cursor=pointer]:
+              - /url: /wiki/Debian
+            - text: and
+            - link "Ubuntu" [ref=e338] [cursor=pointer]:
+              - /url: /wiki/Ubuntu
+            - link "Linux distributions" [ref=e339] [cursor=pointer]:
+              - /url: /wiki/Linux_distribution
+            - text: provide the "Hello, World!" program through their
+            - link "software package manager" [ref=e340] [cursor=pointer]:
+              - /url: /wiki/Package_manager
+            - text: systems, which can be invoked with the command
+            - generic [ref=e341]: hello
+            - text: . It serves as a
+            - link "sanity check" [ref=e342] [cursor=pointer]:
+              - /url: /wiki/Sanity_check
+            - text: and a simple example of installing a software package. For developers, it provides an example of creating a
+            - link ".deb" [ref=e343] [cursor=pointer]:
+              - /url: /wiki/.deb
+            - text: package, either traditionally or using debhelper, and the version of hello used,
+            - link "GNU Hello" [ref=e344] [cursor=pointer]:
+              - /url: /wiki/GNU_Hello
+            - text: ", serves as an example of writing a"
+            - link "GNU" [ref=e345] [cursor=pointer]:
+              - /url: /wiki/GNU
+            - text: program.
+            - superscript [ref=e346]:
+              - link "[14]" [ref=e347] [cursor=pointer]:
+                - /url: "#cite_note-14"
+          - paragraph [ref=e348]:
+            - text: Variations of the "Hello, World!" program that produce a
+            - link "graphical output" [ref=e349] [cursor=pointer]:
+              - /url: /wiki/Computer_graphics
+            - text: (as opposed to text output) have also been shown.
+            - link "Sun" [ref=e350] [cursor=pointer]:
+              - /url: /wiki/Sun_Microsystems
+            - text: demonstrated a "Hello, World!" program in
+            - link "Java" [ref=e351] [cursor=pointer]:
+              - /url: /wiki/Java_(programming_language)
+            - text: based on
+            - link "scalable vector graphics" [ref=e352] [cursor=pointer]:
+              - /url: /wiki/Scalable_vector_graphics
+            - text: ","
+            - superscript [ref=e353]:
+              - link "[15]" [ref=e354] [cursor=pointer]:
+                - /url: "#cite_note-15"
+            - text: and the
+            - link "XL" [ref=e355] [cursor=pointer]:
+              - /url: /wiki/XL_(programming_language)
+            - text: programming language features a spinning Earth "Hello, World!" using
+            - link "3D computer graphics" [ref=e356] [cursor=pointer]:
+              - /url: /wiki/3D_computer_graphics
+            - text: .
+            - superscript [ref=e357]:
+              - link "[16]" [ref=e358] [cursor=pointer]:
+                - /url: "#cite_note-16"
+            - link "Mark Guzdial" [ref=e359] [cursor=pointer]:
+              - /url: /wiki/Mark_Guzdial
+            - text: and
+            - link "Elliot Soloway" [ref=e360] [cursor=pointer]:
+              - /url: /w/index.php?title=Elliot_Soloway&action=edit&redlink=1
+            - text: have suggested that the "hello, world" test message may be outdated now that graphics and sound can be manipulated as easily as text.
+            - superscript [ref=e361]:
+              - link "[17]" [ref=e362] [cursor=pointer]:
+                - /url: "#cite_note-17"
+          - paragraph [ref=e363]:
+            - text: In
+            - link "computer graphics" [ref=e364] [cursor=pointer]:
+              - /url: /wiki/Computer_graphics
+            - text: ", rendering a triangle—the \"Hello Triangle\"—is sometimes used as an introductory example for"
+            - link "graphics libraries" [ref=e365] [cursor=pointer]:
+              - /url: /wiki/Graphics_library
+            - text: .
+            - superscript [ref=e366]:
+              - link "[18]" [ref=e367] [cursor=pointer]:
+                - /url: "#cite_note-18"
+            - superscript [ref=e368]:
+              - link "[19]" [ref=e369] [cursor=pointer]:
+                - /url: "#cite_note-19"
+          - generic [ref=e370]:
+            - heading "Time to Hello World" [level=2] [ref=e371]
+            - generic [ref=e372]:
+              - text: "["
+              - link "edit" [ref=e373] [cursor=pointer]:
+                - /url: /w/index.php?title=%22Hello,_World!%22_program&action=edit&section=3
+              - text: "]"
+          - paragraph [ref=e374]:
+            - text: "\"Time to hello world\" (TTHW) is the time it takes to author a \"Hello, World!\" program in a given programming language. This is one measure of a programming language's ease of use. Since the program is meant as an introduction for people unfamiliar with the language, a more complex \"Hello, World!\" program may indicate that the programming language is less approachable."
+            - superscript [ref=e375]:
+              - link "[20]" [ref=e376] [cursor=pointer]:
+                - /url: "#cite_note-ODwyer-20"
+            - text: For instance, the first publicly known "Hello, World!" program in
+            - link "Malbolge" [ref=e377] [cursor=pointer]:
+              - /url: /wiki/Malbolge
+            - text: (which actually output "HEllO WORld") took two years to be announced, and it was produced not by a human but by a code generator written in
+            - link "Common Lisp" [ref=e378] [cursor=pointer]:
+              - /url: /wiki/Common_Lisp
+            - note [ref=e379]:
+              - text: (see
+              - link "§ Variations" [ref=e380] [cursor=pointer]:
+                - /url: "#Variations"
+              - text: ", above)"
+            - text: .
+          - paragraph [ref=e381]:
+            - text: The concept has been extended beyond programming languages to
+            - link "APIs" [ref=e382] [cursor=pointer]:
+              - /url: /wiki/Application_programming_interface
+            - text: ", as a measure of how simple it is for a new developer to get a basic example working; a shorter time indicates an easier API for developers to adopt."
+            - superscript [ref=e383]:
+              - link "[21]" [ref=e384] [cursor=pointer]:
+                - /url: "#cite_note-21"
+            - superscript [ref=e385]:
+              - link "[22]" [ref=e386] [cursor=pointer]:
+                - /url: "#cite_note-22"
+          - generic [ref=e387]:
+            - heading "Wikipedia articles containing \"Hello, World!\" programs" [level=2] [ref=e388]: Wikipedia articles containing "Hello, World!" programs
+            - generic [ref=e389]:
+              - text: "["
+              - link "edit" [ref=e390] [cursor=pointer]:
+                - /url: /w/index.php?title=%22Hello,_World!%22_program&action=edit&section=4
+              - text: "]"
+          - list [ref=e392]:
+            - listitem [ref=e393]:
+              - link "ABAP" [ref=e394] [cursor=pointer]:
+                - /url: /wiki/ABAP#Hello_world
+              - text: ·
+            - listitem [ref=e395]:
+              - link "Ada" [ref=e396] [cursor=pointer]:
+                - /url: /wiki/Ada_(programming_language)#"Hello,_world!"_in_Ada
+              - text: ·
+            - listitem [ref=e397]:
+              - link "Aldor" [ref=e398] [cursor=pointer]:
+                - /url: /wiki/Aldor#Examples
+              - text: ·
+            - listitem [ref=e399]:
+              - link "ALGOL" [ref=e400] [cursor=pointer]:
+                - /url: /wiki/ALGOL#Timeline:_Hello_world
+              - text: ·
+            - listitem [ref=e401]:
+              - link "ALGOL 60" [ref=e402] [cursor=pointer]:
+                - /url: /wiki/ALGOL_60
+              - text: ·
+            - listitem [ref=e403]:
+              - link "AmbientTalk" [ref=e404] [cursor=pointer]:
+                - /url: /wiki/AmbientTalk#Hello_world
+              - text: ·
+            - listitem [ref=e405]:
+              - link "Amiga E" [ref=e406] [cursor=pointer]:
+                - /url: /wiki/Amiga_E#"Hello,_World!"_example
+              - text: ·
+            - listitem [ref=e407]:
+              - link "Apache Click" [ref=e408] [cursor=pointer]:
+                - /url: /wiki/Apache_Click#Example
+              - text: ·
+            - listitem [ref=e409]:
+              - link "Apache Jelly" [ref=e410] [cursor=pointer]:
+                - /url: /wiki/Apache_Jelly#Usage
+              - text: ·
+            - listitem [ref=e411]:
+              - link "Apache Wicket" [ref=e412] [cursor=pointer]:
+                - /url: /wiki/Apache_Wicket#Example
+              - text: ·
+            - listitem [ref=e413]:
+              - link "AppJar" [ref=e414] [cursor=pointer]:
+                - /url: /wiki/AppJar#Example
+              - text: ·
+            - listitem [ref=e415]:
+              - link "AppleScript" [ref=e416] [cursor=pointer]:
+                - /url: /wiki/AppleScript#Hello,_world!
+              - text: ·
+            - listitem [ref=e417]:
+              - link "Applesoft BASIC" [ref=e418] [cursor=pointer]:
+                - /url: /wiki/Applesoft_BASIC#Sample_code
+              - text: ·
+            - listitem [ref=e419]:
+              - link "Arc" [ref=e420] [cursor=pointer]:
+                - /url: /wiki/Arc_(programming_language)#Examples
+              - text: ·
+            - listitem [ref=e421]:
+              - link "Atari Assembler Editor" [ref=e422] [cursor=pointer]:
+                - /url: /wiki/Atari_Assembler_Editor#Example_code
+              - text: ·
+            - listitem [ref=e423]:
+              - link "AutoLISP" [ref=e424] [cursor=pointer]:
+                - /url: /wiki/AutoLISP#Examples
+              - text: ·
+            - listitem [ref=e425]:
+              - link "AviSynth" [ref=e426] [cursor=pointer]:
+                - /url: /wiki/AviSynth#"Hello_World"
+              - text: ·
+            - listitem [ref=e427]:
+              - link "AWK" [ref=e428] [cursor=pointer]:
+                - /url: /wiki/AWK#Hello_World
+              - text: ·
+            - listitem [ref=e429]:
+              - link "BASIC" [ref=e430] [cursor=pointer]:
+                - /url: /wiki/BASIC#Examples
+              - text: ·
+            - listitem [ref=e431]:
+              - link "Basic Assembly Language" [ref=e432] [cursor=pointer]:
+                - /url: /wiki/Basic_Assembly_Language#Examples
+              - text: ·
+            - listitem [ref=e433]:
+              - link "Ballerina" [ref=e434] [cursor=pointer]:
+                - /url: /wiki/Ballerina_(programming_language)#Hello_World
+              - text: ·
+            - listitem [ref=e435]:
+              - link "BCPL" [ref=e436] [cursor=pointer]:
+                - /url: /wiki/BCPL#Hello_world
+              - text: ·
+            - listitem [ref=e437]:
+              - link "Beatnik" [ref=e438] [cursor=pointer]:
+                - /url: /wiki/Beatnik_(programming_language)#Hello_World
+              - text: ·
+            - listitem [ref=e439]:
+              - link "Befunge" [ref=e440] [cursor=pointer]:
+                - /url: /wiki/Befunge#Sample_Befunge-93_code
+              - text: ·
+            - listitem [ref=e441]:
+              - link "BETA" [ref=e442] [cursor=pointer]:
+                - /url: /wiki/BETA_(programming_language)#Hello_world!
+              - text: ·
+            - listitem [ref=e443]:
+              - link "Blitz BASIC" [ref=e444] [cursor=pointer]:
+                - /url: /wiki/Blitz_BASIC#Examples
+              - text: ·
+            - listitem [ref=e445]:
+              - link "Brainfuck" [ref=e446] [cursor=pointer]:
+                - /url: /wiki/Brainfuck#Hello_World!
+              - text: ·
+            - listitem [ref=e447]:
+              - link "C" [ref=e448] [cursor=pointer]:
+                - /url: /wiki/C_(programming_language)#"Hello,_world"_example
+              - text: ·
+            - listitem [ref=e449]:
+              - link "Caché ObjectScript" [ref=e450] [cursor=pointer]:
+                - /url: /wiki/Cach%C3%A9_ObjectScript#Caché_programming_examples
+              - text: ·
+            - listitem [ref=e451]:
+              - link "Cairo" [ref=e452] [cursor=pointer]:
+                - /url: /wiki/Cairo_(graphics)#Example
+              - text: ·
+            - listitem [ref=e453]:
+              - link "C/AL" [ref=e454] [cursor=pointer]:
+                - /url: /wiki/C/AL#Hello_World
+              - text: ·
+            - listitem [ref=e455]:
+              - link "Carbon" [ref=e456] [cursor=pointer]:
+                - /url: /wiki/Carbon_(programming_language)#Example
+              - text: ·
+            - listitem [ref=e457]:
+              - link "Casio BASIC" [ref=e458] [cursor=pointer]:
+                - /url: /wiki/Casio_BASIC#Examples
+              - text: ·
+            - listitem [ref=e459]:
+              - link "Charm" [ref=e460] [cursor=pointer]:
+                - /url: /wiki/Charm_(programming_language)#Example
+              - text: ·
+            - listitem [ref=e461]:
+              - link "CherryPy" [ref=e462] [cursor=pointer]:
+                - /url: /wiki/CherryPy#Pythonic_interface
+              - text: ·
+            - listitem [ref=e463]:
+              - link "Clean" [ref=e464] [cursor=pointer]:
+                - /url: /wiki/Clean_(programming_language)#Examples
+              - text: ·
+            - listitem [ref=e465]:
+              - link "Clipper" [ref=e466] [cursor=pointer]:
+                - /url: /wiki/Clipper_(programming_language)#Programming_in_Clipper
+              - text: ·
+            - listitem [ref=e467]:
+              - link "C++" [ref=e468] [cursor=pointer]:
+                - /url: /wiki/C%2B%2B#Language
+              - text: ·
+            - listitem [ref=e469]:
+              - link "C#" [ref=e470] [cursor=pointer]:
+                - /url: /wiki/C_Sharp_(programming_language)#Hello_World
+              - text: ·
+            - listitem [ref=e471]:
+              - link "COBOL" [ref=e472] [cursor=pointer]:
+                - /url: /wiki/COBOL#Hello,_world
+              - text: ·
+            - listitem [ref=e473]:
+              - link "Cobra" [ref=e474] [cursor=pointer]:
+                - /url: /wiki/Cobra_(programming_language)#Hello_World
+              - text: ·
+            - listitem [ref=e475]:
+              - link "Common Intermediate Language" [ref=e476] [cursor=pointer]:
+                - /url: /wiki/Common_Intermediate_Language#Example
+              - text: ·
+            - listitem [ref=e477]:
+              - link "Crystal" [ref=e478] [cursor=pointer]:
+                - /url: /wiki/Crystal_(programming_language)#Hello_World
+              - text: ·
+            - listitem [ref=e479]:
+              - link "Cython" [ref=e480] [cursor=pointer]:
+                - /url: /wiki/Cython#Example
+              - text: ·
+            - listitem [ref=e481]:
+              - link "Dart" [ref=e482] [cursor=pointer]:
+                - /url: /wiki/Dart_(programming_language)#Example
+              - text: ·
+            - listitem [ref=e483]:
+              - link "Darwin" [ref=e484] [cursor=pointer]:
+                - /url: /wiki/Darwin_(programming_language)#Example_Code
+              - text: ·
+            - listitem [ref=e485]:
+              - link "Data General Nova" [ref=e486] [cursor=pointer]:
+                - /url: /wiki/Data_General_Nova#Hello_world_program
+              - text: ·
+            - listitem [ref=e487]:
+              - link "Deno" [ref=e488] [cursor=pointer]:
+                - /url: /wiki/Deno_(software)#Examples
+              - text: ·
+            - listitem [ref=e489]:
+              - link "DOORS Extension Language" [ref=e490] [cursor=pointer]:
+                - /url: /wiki/DOORS_Extension_Language#"Hello,_World"_example
+              - text: ·
+            - listitem [ref=e491]:
+              - link "Easy Programming Language" [ref=e492] [cursor=pointer]:
+                - /url: /wiki/Easy_Programming_Language#Programming_examples
+              - text: ·
+            - listitem [ref=e493]:
+              - link "Эль-76" [ref=e494] [cursor=pointer]:
+                - /url: /wiki/El-76#Program_sample
+              - text: ·
+            - listitem [ref=e495]:
+              - link "Elixir" [ref=e496] [cursor=pointer]:
+                - /url: /wiki/Elixir_(programming_language)#Examples
+              - text: ·
+            - listitem [ref=e497]:
+              - link "Enyo" [ref=e498] [cursor=pointer]:
+                - /url: /wiki/Enyo_(software)#Examples
+              - text: ·
+            - listitem [ref=e499]:
+              - link "எழில்" [ref=e500] [cursor=pointer]:
+                - /url: /wiki/Ezhil_(programming_language)#Hello_world
+              - text: ·
+            - listitem [ref=e501]:
+              - link "F#" [ref=e502] [cursor=pointer]:
+                - /url: /wiki/F_Sharp_(programming_language)#Examples
+              - text: ·
+            - listitem [ref=e503]:
+              - link "FastAPI" [ref=e504] [cursor=pointer]:
+                - /url: /wiki/FastAPI#Example
+              - text: ·
+            - listitem [ref=e505]:
+              - link "Fjölnir" [ref=e506] [cursor=pointer]:
+                - /url: /wiki/Fj%C3%B6lnir_(programming_language)#Code_examples
+              - text: ·
+            - listitem [ref=e507]:
+              - link "Flask" [ref=e508] [cursor=pointer]:
+                - /url: /wiki/Flask_(web_framework)#Example
+              - text: ·
+            - listitem [ref=e509]:
+              - link "Flix" [ref=e510] [cursor=pointer]:
+                - /url: /wiki/Flix_(programming_language)#Hello_world
+              - text: ·
+            - listitem [ref=e511]:
+              - link "Forth" [ref=e512] [cursor=pointer]:
+                - /url: /wiki/Forth_(programming_language)#“Hello,_World!”
+              - text: ·
+            - listitem [ref=e513]:
+              - link "FORTRAN" [ref=e514] [cursor=pointer]:
+                - /url: /wiki/Fortran#"Hello,_World!"_example
+              - text: ·
+            - listitem [ref=e515]:
+              - link "Fortress" [ref=e516] [cursor=pointer]:
+                - /url: /wiki/Fortress_(programming_language)#Example:_Hello_world!
+              - text: ·
+            - listitem [ref=e517]:
+              - link "FreeBASIC" [ref=e518] [cursor=pointer]:
+                - /url: /wiki/FreeBASIC#Example_code
+              - text: ·
+            - listitem [ref=e519]:
+              - link "Go" [ref=e520] [cursor=pointer]:
+                - /url: /wiki/Go_(programming_language)#Hello_world
+              - text: ·
+            - listitem [ref=e521]:
+              - link "Godot" [ref=e522] [cursor=pointer]:
+                - /url: /wiki/Godot_(game_engine)#GDScript
+              - text: ·
+            - listitem [ref=e523]:
+              - link "Google Gadgets" [ref=e524] [cursor=pointer]:
+                - /url: /wiki/Google_Gadgets#Technology
+              - text: ·
+            - listitem [ref=e525]:
+              - link "GNU Smalltalk" [ref=e526] [cursor=pointer]:
+                - /url: /wiki/GNU_Smalltalk#Examples
+              - text: ·
+            - listitem [ref=e527]:
+              - link "Hack" [ref=e528] [cursor=pointer]:
+                - /url: /wiki/Hack_(programming_language)#Syntax_and_semantics
+              - text: ·
+            - listitem [ref=e529]:
+              - link "Harbour" [ref=e530] [cursor=pointer]:
+                - /url: /wiki/Harbour_(programming_language)#Sample_code
+              - text: ·
+            - listitem [ref=e531]:
+              - link "Haskell" [ref=e532] [cursor=pointer]:
+                - /url: /wiki/Haskell#Code_examples
+              - text: ·
+            - listitem [ref=e533]:
+              - link "Hollywood" [ref=e534] [cursor=pointer]:
+                - /url: /wiki/Hollywood_(programming_language)#Hello_World_program
+              - text: ·
+            - listitem [ref=e535]:
+              - link "HTML" [ref=e536] [cursor=pointer]:
+                - /url: /wiki/HTML#Markup
+              - text: ·
+            - listitem [ref=e537]:
+              - link "HTML Application" [ref=e538] [cursor=pointer]:
+                - /url: /wiki/HTML_Application#Example
+              - text: ·
+            - listitem [ref=e539]:
+              - link "IBM Open Class" [ref=e540] [cursor=pointer]:
+                - /url: /wiki/IBM_Open_Class#Examples
+              - text: ·
+            - listitem [ref=e541]:
+              - link "Idris" [ref=e542] [cursor=pointer]:
+                - /url: /wiki/Idris_(programming_language)#Features
+              - text: ·
+            - listitem [ref=e543]:
+              - link "INTERCAL" [ref=e544] [cursor=pointer]:
+                - /url: /wiki/INTERCAL#Hello,_world
+              - text: ·
+            - listitem [ref=e545]:
+              - link "Internet Foundation Classes" [ref=e546] [cursor=pointer]:
+                - /url: /wiki/Internet_Foundation_Classes#Hello_World
+              - text: ·
+            - listitem [ref=e547]:
+              - link "Io" [ref=e548] [cursor=pointer]:
+                - /url: /wiki/Io_(programming_language)#Examples
+              - text: ·
+            - listitem [ref=e549]:
+              - link "IRAF" [ref=e550] [cursor=pointer]:
+                - /url: /wiki/IRAF#IRAF_specific_languages
+              - text: ·
+            - listitem [ref=e551]:
+              - link "J" [ref=e552] [cursor=pointer]:
+                - /url: /wiki/J_(programming_language)#Examples
+              - text: ·
+            - listitem [ref=e553]:
+              - link "JADE" [ref=e554] [cursor=pointer]:
+                - /url: /wiki/JADE_(programming_language)#Hello_World!
+              - text: ·
+            - listitem [ref=e555]:
+              - link "Java" [ref=e556] [cursor=pointer]:
+                - /url: /wiki/Java_(programming_language)#Examples
+              - text: ·
+            - listitem [ref=e557]:
+              - link "JavaFX Script" [ref=e558] [cursor=pointer]:
+                - /url: /wiki/JavaFX_Script#Syntax
+              - text: ·
+            - listitem [ref=e559]:
+              - link "JavaScript" [ref=e560] [cursor=pointer]:
+                - /url: /wiki/JavaScript#Simple_examples
+              - text: ·
+            - listitem [ref=e561]:
+              - link "JFace" [ref=e562] [cursor=pointer]:
+                - /url: /wiki/JFace#Example
+              - text: ·
+            - listitem [ref=e563]:
+              - link "K" [ref=e564] [cursor=pointer]:
+                - /url: /wiki/K_(programming_language)#Examples
+              - text: ·
+            - listitem [ref=e565]:
+              - link "KERNAL" [ref=e566] [cursor=pointer]:
+                - /url: /wiki/KERNAL#Example
+              - text: ·
+            - listitem [ref=e567]:
+              - link "Kivy" [ref=e568] [cursor=pointer]:
+                - /url: /wiki/Kivy_(framework)#Code_example
+              - text: ·
+            - listitem [ref=e569]:
+              - link "Kotlin" [ref=e570] [cursor=pointer]:
+                - /url: /wiki/Kotlin#Main_entry_point
+              - text: ·
+            - listitem [ref=e571]:
+              - link "K-Meleon" [ref=e572] [cursor=pointer]:
+                - /url: /wiki/K-Meleon#Customization
+              - text: ·
+            - listitem [ref=e573]:
+              - link "LibreLogo" [ref=e574] [cursor=pointer]:
+                - /url: /wiki/LibreLogo#Hello_world_example
+              - text: ·
+            - listitem [ref=e575]:
+              - link "Lisp" [ref=e576] [cursor=pointer]:
+                - /url: /wiki/Lisp_(programming_language)#Examples
+              - text: ·
+            - listitem [ref=e577]:
+              - link "LiveScript" [ref=e578] [cursor=pointer]:
+                - /url: /wiki/LiveScript_(programming_language)#Syntax
+              - text: ·
+            - listitem [ref=e579]:
+              - link "LOLCODE" [ref=e580] [cursor=pointer]:
+                - /url: /wiki/LOLCODE#Language_structure_and_examples
+              - text: ·
+            - listitem [ref=e581]:
+              - link "Lua" [ref=e582] [cursor=pointer]:
+                - /url: /wiki/Lua_(programming_language)#Syntax
+              - text: ·
+            - listitem [ref=e583]:
+              - link "MAC/65" [ref=e584] [cursor=pointer]:
+                - /url: /wiki/MAC/65#MAC/65_ToolKit
+              - text: ·
+            - listitem [ref=e585]:
+              - link "MACRO-10" [ref=e586] [cursor=pointer]:
+                - /url: /wiki/MACRO-10#Programming_examples
+              - text: ·
+            - listitem [ref=e587]:
+              - link "MACRO-11" [ref=e588] [cursor=pointer]:
+                - /url: /wiki/MACRO-11#Programming_example
+              - text: ·
+            - listitem [ref=e589]:
+              - link "MAD" [ref=e590] [cursor=pointer]:
+                - /url: /wiki/MAD_(programming_language)#"Hello,_world"_example
+              - text: ·
+            - listitem [ref=e591]:
+              - link "Magik" [ref=e592] [cursor=pointer]:
+                - /url: /wiki/Magik_(programming_language)#Hello_World_example
+              - text: ·
+            - listitem [ref=e593]:
+              - link "Malbolge" [ref=e594] [cursor=pointer]:
+                - /url: /wiki/Malbolge#Hello,_World!
+              - text: ·
+            - listitem [ref=e595]:
+              - link "MATLAB" [ref=e596] [cursor=pointer]:
+                - /url: /wiki/MATLAB#"Hello,_world!"_example
+              - text: ·
+            - listitem [ref=e597]:
+              - link "Mercury" [ref=e598] [cursor=pointer]:
+                - /url: /wiki/Mercury_(programming_language)#Examples
+              - text: ·
+            - listitem [ref=e599]:
+              - link "MicroPython" [ref=e600] [cursor=pointer]:
+                - /url: /wiki/MicroPython
+              - text: ·
+            - listitem [ref=e601]:
+              - link "Microsoft Small Basic" [ref=e602] [cursor=pointer]:
+                - /url: /wiki/Microsoft_Small_Basic#Language
+              - text: ·
+            - listitem [ref=e603]:
+              - link "mIRC scripting language" [ref=e604] [cursor=pointer]:
+                - /url: /wiki/MIRC_scripting_language#Code_examples
+              - text: ·
+            - listitem [ref=e605]:
+              - link "MMIX" [ref=e606] [cursor=pointer]:
+                - /url: /wiki/MMIX#Architecture
+              - text: ·
+            - listitem [ref=e607]:
+              - link "Mockito" [ref=e608] [cursor=pointer]:
+                - /url: /wiki/Mockito#Example
+              - text: ·
+            - listitem [ref=e609]:
+              - link "Modula-3" [ref=e610] [cursor=pointer]:
+                - /url: /wiki/Modula-3#Syntax
+              - text: ·
+            - listitem [ref=e611]:
+              - link "Mojo" [ref=e612] [cursor=pointer]:
+                - /url: /wiki/Mojo_(programming_language)#Programming_examples
+              - text: ·
+            - listitem [ref=e613]:
+              - link "Monad" [ref=e614] [cursor=pointer]:
+                - /url: /wiki/Monad_(functional_programming)#IO_monad_(Haskell)
+              - text: ·
+            - listitem [ref=e615]:
+              - link "MUMPS" [ref=e616] [cursor=pointer]:
+                - /url: /wiki/MUMPS#Hello,_World!_example
+              - text: ·
+            - listitem [ref=e617]:
+              - link "MXML" [ref=e618] [cursor=pointer]:
+                - /url: /wiki/MXML#Example_source_code
+              - text: ·
+            - listitem [ref=e619]:
+              - link "Nemerle" [ref=e620] [cursor=pointer]:
+                - /url: /wiki/Nemerle#Hello,_World!
+              - text: ·
+            - listitem [ref=e621]:
+              - link "Newspeak" [ref=e622] [cursor=pointer]:
+                - /url: /wiki/Newspeak_(programming_language)#"Hello_World"_example
+              - text: ·
+            - listitem [ref=e623]:
+              - link "Nim" [ref=e624] [cursor=pointer]:
+                - /url: /wiki/Nim_(programming_language)#Hello_world
+              - text: ·
+            - listitem [ref=e625]:
+              - link "NWScript" [ref=e626] [cursor=pointer]:
+                - /url: /wiki/NWScript#Hello_world
+              - text: ·
+            - listitem [ref=e627]:
+              - link "OmniMark" [ref=e628] [cursor=pointer]:
+                - /url: /wiki/OmniMark#Example_code
+              - text: ·
+            - listitem [ref=e629]:
+              - link "Opa" [ref=e630] [cursor=pointer]:
+                - /url: /wiki/Opa_(programming_language)#Hello_world
+              - text: ·
+            - listitem [ref=e631]:
+              - link "OpenEdge Advanced Business Language" [ref=e632] [cursor=pointer]:
+                - /url: /wiki/OpenEdge_Advanced_Business_Language#Hello_World
+              - text: ·
+            - listitem [ref=e633]:
+              - link "Open Programming Language" [ref=e634] [cursor=pointer]:
+                - /url: /wiki/Open_Programming_Language#Examples
+              - text: ·
+            - listitem [ref=e635]:
+              - link "Oriel" [ref=e636] [cursor=pointer]:
+                - /url: /wiki/Oriel_(scripting_language)#Examples
+              - text: ·
+            - listitem [ref=e637]:
+              - link "ParaSail" [ref=e638] [cursor=pointer]:
+                - /url: /wiki/ParaSail_(programming_language)#Examples
+              - text: ·
+            - listitem [ref=e639]:
+              - link "Parrot assembly language" [ref=e640] [cursor=pointer]:
+                - /url: /wiki/Parrot_assembly_language
+              - text: ·
+            - listitem [ref=e641]:
+              - link "Parrot intermediate representation" [ref=e642] [cursor=pointer]:
+                - /url: /wiki/Parrot_intermediate_representation#Example
+              - text: ·
+            - listitem [ref=e643]:
+              - link "Pascal" [ref=e644] [cursor=pointer]:
+                - /url: /wiki/Pascal_(programming_language)#Language_constructs
+              - text: ·
+            - listitem [ref=e645]:
+              - link "PCASTL" [ref=e646] [cursor=pointer]:
+                - /url: /wiki/PCASTL#Hello_world
+              - text: ·
+            - listitem [ref=e647]:
+              - link "PDP-8" [ref=e648] [cursor=pointer]:
+                - /url: /wiki/PDP-8#String_output
+              - text: ·
+            - listitem [ref=e649]:
+              - link "Perl" [ref=e650] [cursor=pointer]:
+                - /url: /wiki/Perl_language_structure#Basic_syntax
+              - text: ·
+            - listitem [ref=e651]:
+              - link "Perl module" [ref=e652] [cursor=pointer]:
+                - /url: /wiki/Perl_module#Examples
+              - text: ·
+            - listitem [ref=e653]:
+              - link "PHP" [ref=e654] [cursor=pointer]:
+                - /url: /wiki/PHP#Syntax
+              - text: ·
+            - listitem [ref=e655]:
+              - link "Plack" [ref=e656] [cursor=pointer]:
+                - /url: /wiki/Plack_(software)#Examples
+              - text: ·
+            - listitem [ref=e657]:
+              - link "Plua" [ref=e658] [cursor=pointer]:
+                - /url: /wiki/Plua#Sample_code,_Plua_1
+              - text: ·
+            - listitem [ref=e659]:
+              - link "Plus" [ref=e660] [cursor=pointer]:
+                - /url: /wiki/Plus_(programming_language)#"Hello,_world"_example
+              - text: ·
+            - listitem [ref=e661]:
+              - link "PostScript" [ref=e662] [cursor=pointer]:
+                - /url: /wiki/PostScript#"Hello_world"
+              - text: ·
+            - listitem [ref=e663]:
+              - link "PowerBASIC" [ref=e664] [cursor=pointer]:
+                - /url: /wiki/PowerBASIC#Hello_world
+              - text: ·
+            - listitem [ref=e665]:
+              - link "Prolog" [ref=e666] [cursor=pointer]:
+                - /url: /wiki/Prolog#Hello_World
+              - text: ·
+            - listitem [ref=e667]:
+              - link "PureBasic" [ref=e668] [cursor=pointer]:
+                - /url: /wiki/PureBasic#Hello_World_example
+              - text: ·
+            - listitem [ref=e669]:
+              - link "Pure Data" [ref=e670] [cursor=pointer]:
+                - /url: /wiki/Pure_Data#Code_examples
+              - text: ·
+            - listitem [ref=e671]:
+              - link "PureScript" [ref=e672] [cursor=pointer]:
+                - /url: /wiki/PureScript#Examples
+              - text: ·
+            - listitem [ref=e673]:
+              - link "PyGTK" [ref=e674] [cursor=pointer]:
+                - /url: /wiki/PyGTK#Syntax
+              - text: ·
+            - listitem [ref=e675]:
+              - link "Python" [ref=e676] [cursor=pointer]:
+                - /url: /wiki/Python_(programming_language)#Code_examples
+              - text: ·
+            - listitem [ref=e677]:
+              - link "Q" [ref=e678] [cursor=pointer]:
+                - /url: /wiki/Q_(programming_language_from_Kx_Systems)#Examples
+              - text: ·
+            - listitem [ref=e679]:
+              - link "QB64" [ref=e680] [cursor=pointer]:
+                - /url: /wiki/QB64#Syntax
+              - text: ·
+            - listitem [ref=e681]:
+              - link "QuickBASIC" [ref=e682] [cursor=pointer]:
+                - /url: /wiki/QuickBASIC#Syntax_example
+              - text: ·
+            - listitem [ref=e683]:
+              - link "R" [ref=e684] [cursor=pointer]:
+                - /url: /wiki/R_(programming_language)#Hello,_World!
+              - text: ·
+            - listitem [ref=e685]:
+              - link "Rack" [ref=e686] [cursor=pointer]:
+                - /url: /wiki/Rack_(web_server_interface)#Example_application
+              - text: ·
+            - listitem [ref=e687]:
+              - link "Racket" [ref=e688] [cursor=pointer]:
+                - /url: /wiki/Racket_(programming_language)#Code_examples
+              - text: ·
+            - listitem [ref=e689]:
+              - link "Raku" [ref=e690] [cursor=pointer]:
+                - /url: /wiki/Raku_(programming_language)#Hello_world
+              - text: ·
+            - listitem [ref=e691]:
+              - link "React" [ref=e692] [cursor=pointer]:
+                - /url: /wiki/React_(software)#Basic_usage
+              - text: ·
+            - listitem [ref=e693]:
+              - link "React Native" [ref=e694] [cursor=pointer]:
+                - /url: /wiki/React_Native#Hello_World_example
+              - text: ·
+            - listitem [ref=e695]:
+              - link "Rebol" [ref=e696] [cursor=pointer]:
+                - /url: /wiki/Rebol#Design
+              - text: ·
+            - listitem [ref=e697]:
+              - link "Red" [ref=e698] [cursor=pointer]:
+                - /url: /wiki/Red_(programming_language)#Hello_World!
+              - text: ·
+            - listitem [ref=e699]:
+              - link "Refal" [ref=e700] [cursor=pointer]:
+                - /url: /wiki/Refal#Basics
+              - text: ·
+            - listitem [ref=e701]:
+              - link "RGtk2" [ref=e702] [cursor=pointer]:
+                - /url: /wiki/RGtk2#Syntax
+              - text: ·
+            - listitem [ref=e703]:
+              - link "Robot Framework" [ref=e704] [cursor=pointer]:
+                - /url: /wiki/Robot_Framework#Examples
+              - text: ·
+            - listitem [ref=e705]:
+              - link "Ruby" [ref=e706] [cursor=pointer]:
+                - /url: /wiki/Ruby_syntax#Interactive_sessions
+              - text: ·
+            - listitem [ref=e707]:
+              - link "Rust" [ref=e708] [cursor=pointer]:
+                - /url: /wiki/Rust_(programming_language)#Hello_World_program
+              - text: ·
+            - listitem [ref=e709]:
+              - link "SAKO" [ref=e710] [cursor=pointer]:
+                - /url: /wiki/SAKO_(programming_language)#"Hello,_world"_example
+              - text: ·
+            - listitem [ref=e711]:
+              - link "SARL" [ref=e712] [cursor=pointer]:
+                - /url: /wiki/SARL_(programming_language)#Hello,_World!
+              - text: ·
+            - listitem [ref=e713]:
+              - link "Scala" [ref=e714] [cursor=pointer]:
+                - /url: /wiki/Scala_(programming_language)#"Hello_World"_example
+              - text: ·
+            - listitem [ref=e715]:
+              - link "Scilab" [ref=e716] [cursor=pointer]:
+                - /url: /wiki/Scilab#Syntax
+              - text: ·
+            - listitem [ref=e717]:
+              - link "Scratch" [ref=e718] [cursor=pointer]:
+                - /url: /wiki/Scratch_(programming_language)
+              - text: ·
+            - listitem [ref=e719]:
+              - link "Sed" [ref=e720] [cursor=pointer]:
+                - /url: /wiki/Sed#Hello,_world!_example
+              - text: ·
+            - listitem [ref=e721]:
+              - link "Self" [ref=e722] [cursor=pointer]:
+                - /url: /wiki/Self_(programming_language)#Basic_syntax
+              - text: ·
+            - listitem [ref=e723]:
+              - link "Shakespeare" [ref=e724] [cursor=pointer]:
+                - /url: /wiki/Shakespeare_Programming_Language#Example_code
+              - text: ·
+            - listitem [ref=e725]:
+              - link "Simula" [ref=e726] [cursor=pointer]:
+                - /url: /wiki/Simula#Classic_Hello_world
+              - text: ·
+            - listitem [ref=e727]:
+              - link "SmallBASIC" [ref=e728] [cursor=pointer]:
+                - /url: /wiki/SmallBASIC#Syntax
+              - text: ·
+            - listitem [ref=e729]:
+              - link "Smalltalk" [ref=e730] [cursor=pointer]:
+                - /url: /wiki/Smalltalk#Hello_World_example
+              - text: ·
+            - listitem [ref=e731]:
+              - link "Standard ML" [ref=e732] [cursor=pointer]:
+                - /url: /wiki/Standard_ML#Hello,_world!
+              - text: ·
+            - listitem [ref=e733]:
+              - link "Standard Widget Toolkit" [ref=e734] [cursor=pointer]:
+                - /url: /wiki/Standard_Widget_Toolkit#Programming
+              - text: ·
+            - listitem [ref=e735]:
+              - link "Swift" [ref=e736] [cursor=pointer]:
+                - /url: /wiki/Swift_(programming_language)#Basic_Syntax
+              - text: ·
+            - listitem [ref=e737]:
+              - link "TeX" [ref=e738] [cursor=pointer]:
+                - /url: /wiki/TeX#How_it_is_run
+              - text: ·
+            - listitem [ref=e739]:
+              - link "TI-990" [ref=e740] [cursor=pointer]:
+                - /url: /wiki/TI-990#Assembly_Language_Programming_Example
+              - text: ·
+            - listitem [ref=e741]:
+              - link "TI‑BASIC" [ref=e742] [cursor=pointer]:
+                - /url: /wiki/TI-BASIC#Hello_world
+              - text: ·
+            - listitem [ref=e743]:
+              - link "Tornado" [ref=e744] [cursor=pointer]:
+                - /url: /wiki/Tornado_(web_server)#Example
+              - text: ·
+            - listitem [ref=e745]:
+              - link "Turbo Pascal" [ref=e746] [cursor=pointer]:
+                - /url: /wiki/Turbo_Pascal#Syntax
+              - text: ·
+            - listitem [ref=e747]:
+              - link "Turing" [ref=e748] [cursor=pointer]:
+                - /url: /wiki/Turing_(programming_language)#Syntax
+              - text: ·
+            - listitem [ref=e749]:
+              - link "UCBLogo" [ref=e750] [cursor=pointer]:
+                - /url: /wiki/UCBLogo#Syntax
+              - text: ·
+            - listitem [ref=e751]:
+              - link "UEFI" [ref=e752] [cursor=pointer]:
+                - /url: /wiki/UEFI#Applications_development
+              - text: ·
+            - listitem [ref=e753]:
+              - link "Umple" [ref=e754] [cursor=pointer]:
+                - /url: /wiki/Umple#Examples
+              - text: ·
+            - listitem [ref=e755]:
+              - link "Unlambda" [ref=e756] [cursor=pointer]:
+                - /url: /wiki/Unlambda#Basic_principles
+              - text: ·
+            - listitem [ref=e757]:
+              - link "V" [ref=e758] [cursor=pointer]:
+                - /url: /wiki/V_(programming_language)#Hello_world
+              - text: ·
+            - listitem [ref=e759]:
+              - link "Vala" [ref=e760] [cursor=pointer]:
+                - /url: /wiki/Vala_(programming_language)#Hello_world
+              - text: ·
+            - listitem [ref=e761]:
+              - link "Visual Basic" [ref=e762] [cursor=pointer]:
+                - /url: /wiki/Visual_Basic_(.NET)#Hello_World!
+              - text: ·
+            - listitem [ref=e763]:
+              - link "Visual IRC" [ref=e764] [cursor=pointer]:
+                - /url: /wiki/Visual_IRC#Code_examples
+              - text: ·
+            - listitem [ref=e765]:
+              - link "web2py" [ref=e766] [cursor=pointer]:
+                - /url: /wiki/Web2py
+              - text: ·
+            - listitem [ref=e767]:
+              - link "Web Server Gateway Interface" [ref=e768] [cursor=pointer]:
+                - /url: /wiki/Web_Server_Gateway_Interface#Example_application
+              - text: ·
+            - listitem [ref=e769]:
+              - link "Whitespace" [ref=e770] [cursor=pointer]:
+                - /url: /wiki/Whitespace_(programming_language)#Sample_code
+              - text: ·
+            - listitem [ref=e771]:
+              - link "Wt" [ref=e772] [cursor=pointer]:
+                - /url: /wiki/Wt_(web_toolkit)#Code_example
+              - text: ·
+            - listitem [ref=e773]:
+              - link "XBLite" [ref=e774] [cursor=pointer]:
+                - /url: /wiki/XBLite#Sample_Code
+              - text: ·
+            - listitem [ref=e775]:
+              - link "Xojo" [ref=e776] [cursor=pointer]:
+                - /url: /wiki/Xojo#Example_code
+              - text: ·
+            - listitem [ref=e777]:
+              - link "Zig" [ref=e778] [cursor=pointer]:
+                - /url: /wiki/Zig_(programming_language)#Hello_World
+          - generic [ref=e779]:
+            - heading "See also" [level=2] [ref=e780]
+            - generic [ref=e781]:
+              - text: "["
+              - link "edit" [ref=e782] [cursor=pointer]:
+                - /url: /w/index.php?title=%22Hello,_World!%22_program&action=edit&section=5
+              - text: "]"
+          - navigation "Portals" [ref=e783]:
+            - listitem [ref=e784]:
+              - link "icon" [ref=e787] [cursor=pointer]:
+                - /url: /wiki/File:Octicons-terminal.svg
+                - img "icon" [ref=e788]
+              - link "Computer programming portal" [ref=e790] [cursor=pointer]:
+                - /url: /wiki/Portal:Computer_programming
+          - list [ref=e791]:
+            - listitem [ref=e792]:
+              - link "\"99 Bottles of Beer\" as used in computer science" [ref=e793] [cursor=pointer]:
+                - /url: /wiki/99_Bottles_of_Beer#References_in_computer_science
+            - listitem [ref=e794]:
+              - link "Foobar" [ref=e795] [cursor=pointer]:
+                - /url: /wiki/Foobar
+            - listitem [ref=e796]:
+              - link "Java Pet Store" [ref=e797] [cursor=pointer]:
+                - /url: /wiki/Java_BluePrints
+            - listitem [ref=e798]:
+              - link "Just another Perl hacker" [ref=e799] [cursor=pointer]:
+                - /url: /wiki/Just_another_Perl_hacker
+            - listitem [ref=e800]:
+              - link "Outline of computer science" [ref=e801] [cursor=pointer]:
+                - /url: /wiki/Outline_of_computer_science
+            - listitem [ref=e802]:
+              - link "TPK algorithm" [ref=e803] [cursor=pointer]:
+                - /url: /wiki/TPK_algorithm
+          - generic [ref=e804]:
+            - heading "References" [level=2] [ref=e805]
+            - generic [ref=e806]:
+              - text: "["
+              - link "edit" [ref=e807] [cursor=pointer]:
+                - /url: /w/index.php?title=%22Hello,_World!%22_program&action=edit&section=6
+              - text: "]"
+          - list [ref=e809]:
+            - listitem [ref=e810]:
+              - link "Jump up" [ref=e813] [cursor=pointer]:
+                - /url: "#cite_ref-1"
+                - text: ^
+              - generic [ref=e814]:
+                - generic [ref=e815]:
+                  - text: Langbridge, James A. (3 December 2013).
+                  - link "Professional Embedded ARM Development" [ref=e816] [cursor=pointer]:
+                    - /url: https://books.google.com/books?id=y51NAgAAQBAJ&pg=PA74
+                  - text: . John Wiley & Sons.
+                  - link "ISBN" [ref=e817] [cursor=pointer]:
+                    - /url: /wiki/ISBN_(identifier)
+                  - link "9781118887820" [ref=e818] [cursor=pointer]:
+                    - /url: /wiki/Special:BookSources/9781118887820
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=book&rft.btitle=Professional+Embedded+ARM+Development&rft.pub=John+Wiley+%26+Sons&rft.date=2013-12-03&rft.isbn=9781118887820&rft.aulast=Langbridge&rft.aufirst=James+A.&rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3Dy51NAgAAQBAJ%26pg%3DPA74&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e819]:
+              - link "Jump up" [ref=e822] [cursor=pointer]:
+                - /url: "#cite_ref-2"
+                - text: ^
+              - generic [ref=e823]:
+                - generic [ref=e824]:
+                  - link "Kernighan, Brian W." [ref=e825] [cursor=pointer]:
+                    - /url: /wiki/Brian_Kernighan
+                  - text: ;
+                  - link "Ritchie, Dennis M." [ref=e826] [cursor=pointer]:
+                    - /url: /wiki/Dennis_Ritchie
+                  - text: (1978).
+                  - generic "Free registration required" [ref=e827]:
+                    - link "The C Programming Language" [ref=e828] [cursor=pointer]:
+                      - /url: https://archive.org/details/cprogramminglang00kern
+                  - text: (1st ed.).
+                  - link "Englewood Cliffs, New Jersey" [ref=e829] [cursor=pointer]:
+                    - /url: /wiki/Englewood_Cliffs,_New_Jersey
+                  - text: ":"
+                  - link "Prentice Hall" [ref=e830] [cursor=pointer]:
+                    - /url: /wiki/Prentice_Hall
+                  - text: . p.
+                  - link "6" [ref=e831] [cursor=pointer]:
+                    - /url: https://archive.org/details/cprogramminglang00kern/page/6/mode/2up?q=%22hello%2C+world%22
+                  - text: .
+                  - link "ISBN" [ref=e832] [cursor=pointer]:
+                    - /url: /wiki/ISBN_(identifier)
+                  - link "0-13-110163-3" [ref=e833] [cursor=pointer]:
+                    - /url: /wiki/Special:BookSources/0-13-110163-3
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=book&rft.btitle=The+C+Programming+Language&rft.place=Englewood+Cliffs%2C+New+Jersey&rft.pages=6&rft.edition=1st&rft.pub=Prentice+Hall&rft.date=1978&rft.isbn=0-13-110163-3&rft.aulast=Kernighan&rft.aufirst=Brian+W.&rft.au=Ritchie%2C+Dennis+M.&rft_id=https%3A%2F%2Farchive.org%2Fdetails%2Fcprogramminglang00kern&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e834]:
+              - link "Jump up" [ref=e837] [cursor=pointer]:
+                - /url: "#cite_ref-ctut_3-0"
+                - text: ^
+              - generic [ref=e838]:
+                - generic [ref=e839]:
+                  - link "Kernighan, Brian" [ref=e840] [cursor=pointer]:
+                    - /url: /wiki/Brian_Kernighan
+                  - text: (1974).
+                  - 'link "\"Programming in C: A Tutorial\"" [ref=e841] [cursor=pointer]':
+                    - /url: https://www.bell-labs.com/usr/dmr/www/ctut.pdf
+                  - text: (PDF). Bell Labs.
+                  - link "Archived" [ref=e842] [cursor=pointer]:
+                    - /url: https://web.archive.org/web/20220322215231/https://www.bell-labs.com/usr/dmr/www/ctut.pdf
+                  - text: (PDF) from the original on 22 March 2022
+                  - generic [ref=e843]: . Retrieved 9 January 2019
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=unknown&rft.btitle=Programming+in+C%3A+A+Tutorial&rft.pub=Bell+Labs&rft.date=1974&rft.aulast=Kernighan&rft.aufirst=Brian&rft_id=https%3A%2F%2Fwww.bell-labs.com%2Fusr%2Fdmr%2Fwww%2Fctut.pdf&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e844]:
+              - link "Jump up" [ref=e847] [cursor=pointer]:
+                - /url: "#cite_ref-langb_4-0"
+                - text: ^
+              - generic [ref=e848]:
+                - generic [ref=e849]:
+                  - text: Johnson, S. C.;
+                  - link "Kernighan, B. W." [ref=e850] [cursor=pointer]:
+                    - /url: /wiki/Brian_Kernighan
+                  - link "The Programming Language B" [ref=e851] [cursor=pointer]:
+                    - /url: https://www.bell-labs.com/usr/dmr/www/bintro.html
+                  - text: . Bell Labs.
+                  - link "Archived" [ref=e852] [cursor=pointer]:
+                    - /url: https://web.archive.org/web/20150611114355/https://www.bell-labs.com/usr/dmr/www/bintro.html
+                  - text: from the original on 11 June 2015
+                  - generic [ref=e853]: . Retrieved 8 August 2024
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=book&rft.btitle=The+Programming+Language+B&rft.pub=Bell+Labs&rft.aulast=Johnson&rft.aufirst=S.+C.&rft.au=Kernighan%2C+B.+W.&rft_id=https%3A%2F%2Fwww.bell-labs.com%2Fusr%2Fdmr%2Fwww%2Fbintro.html&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e854]:
+              - link "Jump up" [ref=e857] [cursor=pointer]:
+                - /url: "#cite_ref-5"
+                - text: ^
+              - generic [ref=e858]:
+                - generic [ref=e859]:
+                  - link "\"BCPL\"" [ref=e860] [cursor=pointer]:
+                    - /url: http://www.catb.org/jargon/html/B/BCPL.html
+                  - text: .
+                  - link "Jargon File" [ref=e862] [cursor=pointer]:
+                    - /url: /wiki/Jargon_File
+                  - text: .
+                  - link "Archived" [ref=e863] [cursor=pointer]:
+                    - /url: https://web.archive.org/web/20180403000549/http://www.catb.org/jargon/html/B/BCPL.html
+                  - text: from the original on 3 April 2018
+                  - generic [ref=e864]: . Retrieved 21 April 2013
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=unknown&rft.jtitle=Jargon+File&rft.atitle=BCPL&rft_id=http%3A%2F%2Fwww.catb.org%2Fjargon%2Fhtml%2FB%2FBCPL.html&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e865]:
+              - link "Jump up" [ref=e868] [cursor=pointer]:
+                - /url: "#cite_ref-nytobit_6-0"
+                - text: ^
+              - generic [ref=e869]:
+                - generic [ref=e870]:
+                  - link "\"William B. Williams, Radio Personality, Dies\"" [ref=e871] [cursor=pointer]:
+                    - /url: https://select.nytimes.com/search/restricted/article?res=F50714FF3E5B0C778CDDA10894DE484D81
+                  - text: . The New York Times. 4 August 1986.
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=unknown&rft.jtitle=The+New+York+Times&rft.atitle=William+B.+Williams%2C+Radio+Personality%2C+Dies&rft.date=1986-08-04&rft_id=https%3A%2F%2Fselect.nytimes.com%2Fsearch%2Frestricted%2Farticle%3Fres%3DF50714FF3E5B0C778CDDA10894DE484D81&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e872]:
+              - link "Jump up" [ref=e875] [cursor=pointer]:
+                - /url: "#cite_ref-7"
+                - text: ^
+              - generic [ref=e876]:
+                - generic [ref=e877]:
+                  - link "\"C++ Programming/Examples/Hello world\"" [ref=e878] [cursor=pointer]:
+                    - /url: https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples/Hello_world
+                  - text: .
+                  - link "Wikibooks" [ref=e879] [cursor=pointer]:
+                    - /url: /wiki/Wikibooks
+                  - text: .
+                  - link "Archived" [ref=e880] [cursor=pointer]:
+                    - /url: https://web.archive.org/web/20220328130457/https://en.wikibooks.org/wiki/C%2B%2B_Programming/Examples/Hello_world
+                  - text: from the original on 28 March 2022
+                  - generic [ref=e881]: . Retrieved 16 March 2022
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=unknown&rft.btitle=C%2B%2B+Programming%2FExamples%2FHello+world&rft.pub=Wikibooks&rft_id=https%3A%2F%2Fen.wikibooks.org%2Fwiki%2FC%252B%252B_Programming%2FExamples%2FHello_world&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e882]:
+              - link "Jump up" [ref=e885] [cursor=pointer]:
+                - /url: "#cite_ref-8"
+                - text: ^
+              - generic [ref=e886]:
+                - link "A Tutorial for the Go Programming Language." [ref=e887] [cursor=pointer]:
+                  - /url: https://golang.org/doc/go_tutorial.html#tmp_20
+                - link "Archived" [ref=e888] [cursor=pointer]:
+                  - /url: https://web.archive.org/web/20100726052120/http://golang.org/doc/go_tutorial.html#tmp_20
+                - text: 26 July 2010 at the
+                - link "Wayback Machine" [ref=e889] [cursor=pointer]:
+                  - /url: /wiki/Wayback_Machine
+                - text: The Go Programming Language. Retrieved 26 July 2011.
+            - listitem [ref=e890]:
+              - link "Jump up" [ref=e893] [cursor=pointer]:
+                - /url: "#cite_ref-9"
+                - text: ^
+              - generic [ref=e894]:
+                - generic [ref=e895]:
+                  - text: Silva, Mike (11 September 2013).
+                  - link "\"Introduction to Microcontrollers - Hello World\"" [ref=e896] [cursor=pointer]:
+                    - /url: http://www.embeddedrelated.com/showarticle/460.php
+                  - text: . EmbeddedRelated.com.
+                  - link "Archived" [ref=e897] [cursor=pointer]:
+                    - /url: https://web.archive.org/web/20150522081938/http://www.embeddedrelated.com/showarticle/460.php
+                  - text: from the original on 22 May 2015
+                  - generic [ref=e898]: . Retrieved 19 May 2015
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=unknown&rft.jtitle=EmbeddedRelated.com&rft.atitle=Introduction+to+Microcontrollers+-+Hello+World&rft.date=2013-09-11&rft.aulast=Silva&rft.aufirst=Mike&rft_id=http%3A%2F%2Fwww.embeddedrelated.com%2Fshowarticle%2F460.php&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e899]:
+              - link "Jump up" [ref=e902] [cursor=pointer]:
+                - /url: "#cite_ref-10"
+                - text: ^
+              - generic [ref=e903]:
+                - generic [ref=e904]:
+                  - text: George, Ligo (8 May 2013).
+                  - link "\"Blinking LED using Atmega32 Microcontroller and Atmel Studio\"" [ref=e905] [cursor=pointer]:
+                    - /url: https://electrosome.com/blinking-led-atmega32-avr-microcontroller/
+                  - text: . electroSome.
+                  - link "Archived" [ref=e906] [cursor=pointer]:
+                    - /url: https://web.archive.org/web/20141105123532/http://electrosome.com/blinking-led-atmega32-avr-microcontroller
+                  - text: from the original on 5 November 2014
+                  - generic [ref=e907]: . Retrieved 19 May 2015
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=unknown&rft.jtitle=electroSome&rft.atitle=Blinking+LED+using+Atmega32+Microcontroller+and+Atmel+Studio&rft.date=2013-05-08&rft.aulast=George&rft.aufirst=Ligo&rft_id=https%3A%2F%2Felectrosome.com%2Fblinking-led-atmega32-avr-microcontroller%2F&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e908]:
+              - link "Jump up" [ref=e911] [cursor=pointer]:
+                - /url: "#cite_ref-11"
+                - text: ^
+              - generic [ref=e912]:
+                - generic [ref=e913]:
+                  - text: PT, Ranjeeth.
+                  - link "\"2. AVR Microcontrollers in Linux HOWTO\"" [ref=e914] [cursor=pointer]:
+                    - /url: http://www.tldp.org/HOWTO/Avr-Microcontrollers-in-Linux-Howto/x207.html
+                  - text: . The Linux Documentation Project.
+                  - link "Archived" [ref=e915] [cursor=pointer]:
+                    - /url: https://web.archive.org/web/20150502194301/http://www.tldp.org/HOWTO/Avr-Microcontrollers-in-Linux-Howto/x207.html
+                  - text: from the original on 2 May 2015
+                  - generic [ref=e916]: . Retrieved 19 May 2015
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=unknown&rft.jtitle=The+Linux+Documentation+Project&rft.atitle=2.+AVR+Microcontrollers+in+Linux+HOWTO&rft.aulast=PT&rft.aufirst=Ranjeeth&rft_id=http%3A%2F%2Fwww.tldp.org%2FHOWTO%2FAvr-Microcontrollers-in-Linux-Howto%2Fx207.html&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e917]:
+              - link "Jump up" [ref=e920] [cursor=pointer]:
+                - /url: "#cite_ref-12"
+                - text: ^
+              - generic [ref=e921]:
+                - generic [ref=e922]:
+                  - text: Andersson, Sven-Åke (2 April 2012).
+                  - link "\"3.2 The first Altera FPGA design\"" [ref=e923] [cursor=pointer]:
+                    - /url: https://web.archive.org/web/20150521222132/http://www.rte.se/blog/blogg-modesty-corex/first-altera-fpga-design/3.2
+                  - text: . Raidió Teilifís Éireann. Archived from
+                  - link "the original" [ref=e924] [cursor=pointer]:
+                    - /url: http://www.rte.se/blog/blogg-modesty-corex/first-altera-fpga-design/3.2
+                  - text: on 21 May 2015
+                  - generic [ref=e925]: . Retrieved 19 May 2015
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=unknown&rft.btitle=3.2+The+first+Altera+FPGA+design&rft.pub=Raidi%C3%B3+Teilif%C3%ADs+%C3%89ireann&rft.date=2012-04-02&rft.aulast=Andersson&rft.aufirst=Sven-%C3%85ke&rft_id=http%3A%2F%2Fwww.rte.se%2Fblog%2Fblogg-modesty-corex%2Ffirst-altera-fpga-design%2F3.2&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e926]:
+              - link "Jump up" [ref=e929] [cursor=pointer]:
+                - /url: "#cite_ref-13"
+                - text: ^
+              - generic [ref=e930]:
+                - generic [ref=e931]:
+                  - text: Fabio, Adam (6 April 2014).
+                  - 'link "\"CPLD Tutorial: Learn programmable logic the easy way\"" [ref=e932] [cursor=pointer]':
+                    - /url: http://hackaday.com/2014/04/06/cpld-tutorial-learn-programmable-logic-the-easy-way/
+                  - text: . Hackaday.
+                  - link "Archived" [ref=e933] [cursor=pointer]:
+                    - /url: https://web.archive.org/web/20150520063507/http://hackaday.com/2014/04/06/cpld-tutorial-learn-programmable-logic-the-easy-way/
+                  - text: from the original on 20 May 2015
+                  - generic [ref=e934]: . Retrieved 19 May 2015
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=unknown&rft.jtitle=Hackaday&rft.atitle=CPLD+Tutorial%3A+Learn+programmable+logic+the+easy+way&rft.date=2014-04-06&rft.aulast=Fabio&rft.aufirst=Adam&rft_id=http%3A%2F%2Fhackaday.com%2F2014%2F04%2F06%2Fcpld-tutorial-learn-programmable-logic-the-easy-way%2F&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e935]:
+              - link "Jump up" [ref=e938] [cursor=pointer]:
+                - /url: "#cite_ref-14"
+                - text: ^
+              - generic [ref=e939]:
+                - generic [ref=e940]:
+                  - link "\"Hello\"" [ref=e941] [cursor=pointer]:
+                    - /url: https://archive.today/20140529011826/http://www.gnu.org/software/hello/
+                  - text: . GNU Project. Free Software Foundation. Archived from
+                  - link "the original" [ref=e942] [cursor=pointer]:
+                    - /url: https://www.gnu.org/software/hello/
+                  - text: on 29 May 2014
+                  - generic [ref=e943]: . Retrieved 7 July 2017
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=unknown&rft.jtitle=GNU+Project&rft.atitle=Hello&rft_id=https%3A%2F%2Fwww.gnu.org%2Fsoftware%2Fhello%2F&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e944]:
+              - link "Jump up" [ref=e947] [cursor=pointer]:
+                - /url: "#cite_ref-15"
+                - text: ^
+              - generic [ref=e948]:
+                - generic [ref=e949]: Jolif, Christophe (January 2003). "Bringing SVG Power to Java Applications". Sun Developer Network.
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.jtitle=Sun+Developer+Network&rft.atitle=Bringing+SVG+Power+to+Java+Applications&rft.date=2003-01&rft.aulast=Jolif&rft.aufirst=Christophe&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e950]:
+              - link "Jump up" [ref=e953] [cursor=pointer]:
+                - /url: "#cite_ref-16"
+                - text: ^
+              - generic [ref=e954]:
+                - generic [ref=e955]:
+                  - text: de Dinechin, Christophe (24 July 2010).
+                  - link "\"Hello world!\"" [ref=e956] [cursor=pointer]:
+                    - /url: http://grenouillebouillie.wordpress.com/2010/07/24/hello-world/
+                  - text: . Grenouille Bouillie.
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=unknown&rft.btitle=Hello+world%21&rft.pub=Grenouille+Bouillie&rft.date=2010-07-24&rft.aulast=de+Dinechin&rft.aufirst=Christophe&rft_id=http%3A%2F%2Fgrenouillebouillie.wordpress.com%2F2010%2F07%2F24%2Fhello-world%2F&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e957]:
+              - link "Jump up" [ref=e960] [cursor=pointer]:
+                - /url: "#cite_ref-17"
+                - text: ^
+              - generic [ref=e961]:
+                - generic [ref=e962]:
+                  - link "\"Teaching the Nintendo Generation to Program\"" [ref=e963] [cursor=pointer]:
+                    - /url: https://web.archive.org/web/20160505190520/http://www.bfoit.org/itp/Soloway/CACM_Nintendo_Generation.pdf
+                  - text: (PDF). bfoit.org. Archived from
+                  - link "the original" [ref=e964] [cursor=pointer]:
+                    - /url: http://www.bfoit.org/itp/Soloway/CACM_Nintendo_Generation.pdf
+                  - text: (PDF) on 5 May 2016
+                  - generic [ref=e965]: . Retrieved 27 December 2015
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=unknown&rft.jtitle=bfoit.org&rft.atitle=Teaching+the+Nintendo+Generation+to+Program&rft_id=http%3A%2F%2Fwww.bfoit.org%2Fitp%2FSoloway%2FCACM_Nintendo_Generation.pdf&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e966]:
+              - link "Jump up" [ref=e969] [cursor=pointer]:
+                - /url: "#cite_ref-18"
+                - text: ^
+              - generic [ref=e970]:
+                - generic [ref=e971]:
+                  - text: Vries, Joey de (2020). Learn OpenGL - Graphics Programming. Kendall & Welling. p. 26.
+                  - link "ISBN" [ref=e972] [cursor=pointer]:
+                    - /url: /wiki/ISBN_(identifier)
+                  - link "978-90-90-33256-7" [ref=e973] [cursor=pointer]:
+                    - /url: /wiki/Special:BookSources/978-90-90-33256-7
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=book&rft.btitle=Learn+OpenGL+-+Graphics+Programming&rft.pages=26&rft.pub=Kendall+%26+Welling&rft.date=2020&rft.isbn=978-90-90-33256-7&rft.aulast=Vries&rft.aufirst=Joey+de&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e974]:
+              - link "Jump up" [ref=e977] [cursor=pointer]:
+                - /url: "#cite_ref-19"
+                - text: ^
+              - generic [ref=e978]:
+                - generic [ref=e979]:
+                  - text: Beuken, Brian (January 2018). "Coding games on the Raspberry Pi in C/C++ Part 01".
+                  - link "The MagPi" [ref=e981] [cursor=pointer]:
+                    - /url: /wiki/The_MagPi
+                  - text: . No. 65. p. 57. next time we will expand our code to start working with graphics and the famous 'hello triangle' code that absolutely no one uses except game coders
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=article&rft.jtitle=The+MagPi&rft.atitle=Coding+games+on+the+Raspberry+Pi+in+C%2FC%2B%2B+Part+01&rft.issue=65&rft.pages=57&rft.date=2018-01&rft.aulast=Beuken&rft.aufirst=Brian&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e982]:
+              - link "Jump up" [ref=e985] [cursor=pointer]:
+                - /url: "#cite_ref-ODwyer_20-0"
+                - text: ^
+              - generic [ref=e986]:
+                - generic [ref=e987]:
+                  - text: O'Dwyer, Arthur (September 2017).
+                  - 'link "Mastering the C++17 STL: Make full use of the standard library components in C++17" [ref=e988] [cursor=pointer]':
+                    - /url: https://books.google.com/books?id=zJlGDwAAQBAJ&q=%22TTHW%22&pg=PA251
+                  - text: .
+                  - link "Packt Publishing Ltd" [ref=e989] [cursor=pointer]:
+                    - /url: /wiki/Packt_Publishing_Ltd
+                  - text: . p. 251.
+                  - link "ISBN" [ref=e990] [cursor=pointer]:
+                    - /url: /wiki/ISBN_(identifier)
+                  - link "978-1-78728-823-2" [ref=e991] [cursor=pointer]:
+                    - /url: /wiki/Special:BookSources/978-1-78728-823-2
+                  - generic [ref=e992]: . Retrieved 4 December 2019
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=book&rft.btitle=Mastering+the+C%2B%2B17+STL%3A+Make+full+use+of+the+standard+library+components+in+C%2B%2B17&rft.pages=251&rft.pub=Packt+Publishing+Ltd&rft.date=2017-09&rft.isbn=978-1-78728-823-2&rft.aulast=O%27Dwyer&rft.aufirst=Arthur&rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DzJlGDwAAQBAJ%26q%3D%2522TTHW%2522%26pg%3DPA251&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e993]:
+              - link "Jump up" [ref=e996] [cursor=pointer]:
+                - /url: "#cite_ref-21"
+                - text: ^
+              - generic [ref=e997]:
+                - generic [ref=e998]:
+                  - text: Wiegers, Harold (28 June 2018).
+                  - link "\"The importance of \"Time to First Hello, World!\" an efficient API program\"" [ref=e999] [cursor=pointer]:
+                    - /url: https://apifriends.com/api-management/api-program-time-first-hello-world/
+                  - text: .
+                  - link "Archived" [ref=e1000] [cursor=pointer]:
+                    - /url: https://web.archive.org/web/20200219061813/https://apifriends.com/api-management/api-program-time-first-hello-world/
+                  - text: from the original on 19 February 2020
+                  - generic [ref=e1001]: . Retrieved 19 February 2020
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=unknown&rft.btitle=The+importance+of+%22Time+to+First+Hello%2C+World%21%22+an+efficient+API+program&rft.date=2018-06-28&rft.aulast=Wiegers&rft.aufirst=Harold&rft_id=https%3A%2F%2Fapifriends.com%2Fapi-management%2Fapi-program-time-first-hello-world%2F&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e1002]:
+              - link "Jump up" [ref=e1005] [cursor=pointer]:
+                - /url: "#cite_ref-22"
+                - text: ^
+              - generic [ref=e1006]:
+                - generic [ref=e1007]:
+                  - text: Jin, Brenda; Sahni, Saurabh; Shevat, Amir (29 August 2018).
+                  - 'link "Designing Web APIs: Building APIs That Developers Love" [ref=e1008] [cursor=pointer]':
+                    - /url: https://books.google.com/books?id=Dg1rDwAAQBAJ&q=%22time%20to%20hello%20world%22&pg=PT150
+                  - text: . O'Reilly Media.
+                  - link "ISBN" [ref=e1009] [cursor=pointer]:
+                    - /url: /wiki/ISBN_(identifier)
+                  - link "9781492026877" [ref=e1010] [cursor=pointer]:
+                    - /url: /wiki/Special:BookSources/9781492026877
+                  - generic [ref=e1011]: . Retrieved 19 February 2020
+                  - text: .
+                - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.genre=book&rft.btitle=Designing+Web+APIs%3A+Building+APIs+That+Developers+Love&rft.pub=O%27Reilly+Media&rft.date=2018-08-29&rft.isbn=9781492026877&rft.aulast=Jin&rft.aufirst=Brenda&rft.au=Sahni%2C+Saurabh&rft.au=Shevat%2C+Amir&rft_id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DDg1rDwAAQBAJ%26q%3D%2522time%2520to%2520hello%2520world%2522%26pg%3DPT150&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+          - generic [ref=e1012]:
+            - heading "External links" [level=2] [ref=e1013]
+            - generic [ref=e1014]:
+              - text: "["
+              - link "edit" [ref=e1015] [cursor=pointer]:
+                - /url: /w/index.php?title=%22Hello,_World!%22_program&action=edit&section=7
+              - text: "]"
+          - generic [ref=e1017]:
+            - link [ref=e1020] [cursor=pointer]:
+              - /url: /wiki/File:Commons-logo.svg
+            - generic [ref=e1021]:
+              - text: Wikimedia Commons has media related to
+              - link "Hello World" [ref=e1023] [cursor=pointer]:
+                - /url: https://commons.wikimedia.org/wiki/Category:Hello_World
+              - text: .
+          - generic [ref=e1025]:
+            - link [ref=e1028] [cursor=pointer]:
+              - /url: /wiki/File:Wikibooks-logo-en-noslogan.svg
+            - generic [ref=e1029]:
+              - text: The Wikibook
+              - link "Computer Programming" [ref=e1031] [cursor=pointer]:
+                - /url: https://en.wikibooks.org/wiki/Computer_Programming
+              - text: "has a page on the topic of:"
+              - link "Hello world" [ref=e1034] [cursor=pointer]:
+                - /url: https://en.wikibooks.org/wiki/Computer_Programming/Hello_world
+          - generic [ref=e1036]:
+            - link [ref=e1039] [cursor=pointer]:
+              - /url: /wiki/File:Wikiversity_logo_2017.svg
+            - generic [ref=e1040]:
+              - text: Wikiversity has learning resources about
+              - link "\"Hello, World!\" program" [ref=e1043] [cursor=pointer]:
+                - /url: https://en.wikiversity.org/wiki/Special:Search/%22Hello,_World!%22_program
+          - list [ref=e1044]:
+            - listitem [ref=e1045]:
+              - link "The Hello World Collection" [ref=e1046] [cursor=pointer]:
+                - /url: https://helloworldcollection.de
+            - listitem [ref=e1047]:
+              - generic [ref=e1048]:
+                - link "\"Hello world/Text\"" [ref=e1049] [cursor=pointer]:
+                  - /url: https://rosettacode.org/wiki/Hello_world/Text
+                - text: .
+                - link "Rosetta Code" [ref=e1051] [cursor=pointer]:
+                  - /url: /wiki/Rosetta_Code
+                - text: . 23 May 2024.
+              - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=unknown&rft.jtitle=Rosetta+Code&rft.atitle=Hello+world%2FText&rft.date=2024-05-23&rft_id=https%3A%2F%2Frosettacode.org%2Fwiki%2FHello_world%2FText&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e1052]:
+              - generic [ref=e1053]:
+                - 'link "\"GitHub – leachim6/hello-world: Hello world in every computer language. Thanks to everyone who contributes to this, make sure to see CONTRIBUTING.md for contribution instructions!\"" [ref=e1054] [cursor=pointer]':
+                  - /url: https://github.com/leachim6/hello-world
+                - text: .
+                - link "GitHub" [ref=e1056] [cursor=pointer]:
+                  - /url: /wiki/GitHub
+                - text: . 30 October 2021.
+              - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=unknown&rft.jtitle=GitHub&rft.atitle=GitHub+%E2%80%93+leachim6%2Fhello-world%3A+Hello+world+in+every+computer+language.+Thanks+to+everyone+who+contributes+to+this%2C+make+sure+to+see+CONTRIBUTING.md+for+contribution+instructions%21&rft.date=2021-10-30&rft_id=https%3A%2F%2Fgithub.com%2Fleachim6%2Fhello-world&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+            - listitem [ref=e1057]:
+              - generic [ref=e1058]:
+                - 'link "\"Unsung Heroes of IT: Part One: Brian Kernighan\"" [ref=e1059] [cursor=pointer]':
+                  - /url: https://web.archive.org/web/20160326193543/http://theunsungheroesofit.com/helloworld/
+                - text: . TheUnsungHeroesOfIT.com. Archived from
+                - link "the original" [ref=e1060] [cursor=pointer]:
+                  - /url: http://theunsungheroesofit.com/helloworld/
+                - text: on 26 March 2016
+                - generic [ref=e1061]: . Retrieved 23 August 2014
+                - text: .
+              - generic "ctx_ver=Z39.88-2004&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&rft.genre=unknown&rft.jtitle=TheUnsungHeroesOfIT.com&rft.atitle=Unsung+Heroes+of+IT%3A+Part+One%3A+Brian+Kernighan&rft_id=http%3A%2F%2Ftheunsungheroesofit.com%2Fhelloworld%2F&rfr_id=info%3Asid%2Fen.wikipedia.org%3A%22Hello%2C+World%21%22+program"
+          - navigation "Standard test items" [ref=e1062]:
+            - table [ref=e1063]:
+              - rowgroup [ref=e1064]:
+                - row "[hide] v · t · e Standard test items" [ref=e1065]:
+                  - columnheader "[hide] v · t · e Standard test items" [ref=e1066]:
+                    - button "[hide]" [expanded] [ref=e1067] [cursor=pointer]
+                    - list [ref=e1069]:
+                      - listitem [ref=e1070]:
+                        - link "v" [ref=e1071] [cursor=pointer]:
+                          - /url: /wiki/Template:Standard_test_item
+                        - text: ·
+                      - listitem [ref=e1072]:
+                        - link "t" [ref=e1073] [cursor=pointer]:
+                          - /url: /wiki/Template_talk:Standard_test_item
+                        - text: ·
+                      - listitem [ref=e1074]:
+                        - link "e" [ref=e1075] [cursor=pointer]:
+                          - /url: /wiki/Special:EditPage/Template:Standard_test_item
+                    - generic [ref=e1076]: Standard test items
+                - row "Pangram · Reference implementation · Sanity check · Standard test image" [ref=e1077]:
+                  - cell "Pangram · Reference implementation · Sanity check · Standard test image" [ref=e1078]:
+                    - list [ref=e1080]:
+                      - listitem [ref=e1081]:
+                        - link "Pangram" [ref=e1082] [cursor=pointer]:
+                          - /url: /wiki/Pangram
+                        - text: ·
+                      - listitem [ref=e1083]:
+                        - link "Reference implementation" [ref=e1084] [cursor=pointer]:
+                          - /url: /wiki/Reference_implementation
+                        - text: ·
+                      - listitem [ref=e1085]:
+                        - link "Sanity check" [ref=e1086] [cursor=pointer]:
+                          - /url: /wiki/Sanity_check
+                        - text: ·
+                      - listitem [ref=e1087]:
+                        - link "Standard test image" [ref=e1088] [cursor=pointer]:
+                          - /url: /wiki/Standard_test_image
+                - row "Artificial intelligence (Machine learning) Chinese room · ImageNet · MNIST database · Turing test · List" [ref=e1089]:
+                  - rowheader "Artificial intelligence (Machine learning)" [ref=e1090]:
+                    - link "Artificial intelligence" [ref=e1091] [cursor=pointer]:
+                      - /url: /wiki/Artificial_intelligence
+                    - text: (
+                    - link "Machine learning" [ref=e1092] [cursor=pointer]:
+                      - /url: /wiki/Machine_learning
+                    - text: )
+                  - cell "Chinese room · ImageNet · MNIST database · Turing test · List" [ref=e1093]:
+                    - list [ref=e1095]:
+                      - listitem [ref=e1096]:
+                        - link "Chinese room" [ref=e1097] [cursor=pointer]:
+                          - /url: /wiki/Chinese_room
+                        - text: ·
+                      - listitem [ref=e1098]:
+                        - link "ImageNet" [ref=e1099] [cursor=pointer]:
+                          - /url: /wiki/ImageNet
+                        - text: ·
+                      - listitem [ref=e1100]:
+                        - link "MNIST database" [ref=e1101] [cursor=pointer]:
+                          - /url: /wiki/MNIST_database
+                        - text: ·
+                      - listitem [ref=e1102]:
+                        - link "Turing test" [ref=e1103] [cursor=pointer]:
+                          - /url: /wiki/Turing_test
+                        - text: ·
+                      - listitem [ref=e1104]:
+                        - link "List" [ref=e1105] [cursor=pointer]:
+                          - /url: /wiki/List_of_datasets_for_machine-learning_research
+                - row "Television (test card) SMPTE color bars · EBU colour bars · Indian-head test pattern · EIA 1956 resolution chart · BBC Test Card A, B, C, D, E, F, G, H, J, W, X · ETP-1 · Philips circle pattern (PM 5538, PM 5540, PM 5544, PM 5644) · Snell & Wilcox SW2/SW4 · Telefunken FuBK · TVE test card · UEIT" [ref=e1106]:
+                  - rowheader "Television (test card)" [ref=e1107]:
+                    - text: Television (
+                    - link "test card" [ref=e1108] [cursor=pointer]:
+                      - /url: /wiki/Test_card
+                    - text: )
+                  - cell "SMPTE color bars · EBU colour bars · Indian-head test pattern · EIA 1956 resolution chart · BBC Test Card A, B, C, D, E, F, G, H, J, W, X · ETP-1 · Philips circle pattern (PM 5538, PM 5540, PM 5544, PM 5644) · Snell & Wilcox SW2/SW4 · Telefunken FuBK · TVE test card · UEIT" [ref=e1109]:
+                    - list [ref=e1111]:
+                      - listitem [ref=e1112]:
+                        - link "SMPTE color bars" [ref=e1113] [cursor=pointer]:
+                          - /url: /wiki/SMPTE_color_bars
+                        - text: ·
+                      - listitem [ref=e1114]:
+                        - link "EBU colour bars" [ref=e1115] [cursor=pointer]:
+                          - /url: /wiki/EBU_colour_bars
+                        - text: ·
+                      - listitem [ref=e1116]:
+                        - link "Indian-head test pattern" [ref=e1117] [cursor=pointer]:
+                          - /url: /wiki/Indian-head_test_pattern
+                        - text: ·
+                      - listitem [ref=e1118]:
+                        - link "EIA 1956 resolution chart" [ref=e1119] [cursor=pointer]:
+                          - /url: /wiki/EIA_1956_resolution_chart
+                        - text: ·
+                      - listitem [ref=e1120]:
+                        - link "BBC Test Card" [ref=e1121] [cursor=pointer]:
+                          - /url: /wiki/List_of_BBC_test_cards
+                        - link "A" [ref=e1122] [cursor=pointer]:
+                          - /url: /wiki/List_of_BBC_test_cards#Test_Card_A
+                        - text: ","
+                        - link "B" [ref=e1123] [cursor=pointer]:
+                          - /url: /wiki/List_of_BBC_test_cards#Test_Card_B
+                        - text: ","
+                        - link "C" [ref=e1124] [cursor=pointer]:
+                          - /url: /wiki/List_of_BBC_test_cards#Test_Card_C
+                        - text: ","
+                        - link "D" [ref=e1125] [cursor=pointer]:
+                          - /url: /wiki/List_of_BBC_test_cards#Test_Card_D
+                        - text: ","
+                        - link "E" [ref=e1126] [cursor=pointer]:
+                          - /url: /wiki/List_of_BBC_test_cards#Test_Card_E_(later_Test_Card_C)
+                        - text: ","
+                        - link "F" [ref=e1127] [cursor=pointer]:
+                          - /url: /wiki/Test_Card_F
+                        - text: ","
+                        - link "G" [ref=e1128] [cursor=pointer]:
+                          - /url: /wiki/List_of_BBC_test_cards#Test_Card_G
+                        - text: ","
+                        - link "H" [ref=e1129] [cursor=pointer]:
+                          - /url: /wiki/List_of_BBC_test_cards#Test_Card_H
+                        - text: ","
+                        - link "J" [ref=e1130] [cursor=pointer]:
+                          - /url: /wiki/Test_Card_F#testcardj
+                        - text: ","
+                        - link "W" [ref=e1131] [cursor=pointer]:
+                          - /url: /wiki/Test_Card_F#testcardw
+                        - text: ","
+                        - link "X" [ref=e1132] [cursor=pointer]:
+                          - /url: /wiki/Test_Card_F#testcardx
+                        - text: ·
+                      - listitem [ref=e1133]:
+                        - link "ETP-1" [ref=e1134] [cursor=pointer]:
+                          - /url: /wiki/ETP-1
+                        - text: ·
+                      - listitem [ref=e1135]:
+                        - link "Philips circle pattern" [ref=e1136] [cursor=pointer]:
+                          - /url: /wiki/Philips_circle_pattern
+                        - text: (
+                        - link "PM 5538" [ref=e1137] [cursor=pointer]:
+                          - /url: /wiki/Philips_circle_pattern#PM5534
+                        - text: ","
+                        - link "PM 5540" [ref=e1138] [cursor=pointer]:
+                          - /url: /wiki/Philips_PM5540
+                        - text: ","
+                        - link "PM 5544" [ref=e1139] [cursor=pointer]:
+                          - /url: /wiki/Philips_circle_pattern#PM5544
+                        - text: ","
+                        - link "PM 5644" [ref=e1140] [cursor=pointer]:
+                          - /url: /wiki/Philips_circle_pattern#PM5644
+                        - text: ) ·
+                      - listitem [ref=e1141]:
+                        - link "Snell & Wilcox SW2/SW4" [ref=e1142] [cursor=pointer]:
+                          - /url: /wiki/Snell_%26_Wilcox_Zone_Plate
+                        - text: ·
+                      - listitem [ref=e1143]:
+                        - link "Telefunken FuBK" [ref=e1144] [cursor=pointer]:
+                          - /url: /wiki/Telefunken_FuBK
+                        - text: ·
+                      - listitem [ref=e1145]:
+                        - link "TVE test card" [ref=e1146] [cursor=pointer]:
+                          - /url: /wiki/TVE_test_card
+                        - text: ·
+                      - listitem [ref=e1147]:
+                        - link "UEIT" [ref=e1148] [cursor=pointer]:
+                          - /url: /wiki/Universal_Electronic_Test_Chart
+                - row "Computer languages \"Hello, World!\" program · Quine · Trabb Pardo–Knuth algorithm · Man or boy test · Just another Perl hacker" [ref=e1149]:
+                  - rowheader "Computer languages" [ref=e1150]:
+                    - link "Computer languages" [ref=e1151] [cursor=pointer]:
+                      - /url: /wiki/Computer_language
+                  - cell "\"Hello, World!\" program · Quine · Trabb Pardo–Knuth algorithm · Man or boy test · Just another Perl hacker" [ref=e1152]:
+                    - list [ref=e1154]:
+                      - listitem [ref=e1155]: "\"Hello, World!\" program ·"
+                      - listitem [ref=e1156]:
+                        - link "Quine" [ref=e1157] [cursor=pointer]:
+                          - /url: /wiki/Quine_(computing)
+                        - text: ·
+                      - listitem [ref=e1158]:
+                        - link "Trabb Pardo–Knuth algorithm" [ref=e1159] [cursor=pointer]:
+                          - /url: /wiki/TPK_algorithm
+                        - text: ·
+                      - listitem [ref=e1160]:
+                        - link "Man or boy test" [ref=e1161] [cursor=pointer]:
+                          - /url: /wiki/Man_or_boy_test
+                        - text: ·
+                      - listitem [ref=e1162]:
+                        - link "Just another Perl hacker" [ref=e1163] [cursor=pointer]:
+                          - /url: /wiki/Perl#Community
+                - row "Data compression Calgary corpus · Canterbury corpus · Silesia corpus · enwik8, enwik9" [ref=e1164]:
+                  - rowheader "Data compression" [ref=e1165]:
+                    - link "Data compression" [ref=e1166] [cursor=pointer]:
+                      - /url: /wiki/Data_compression
+                  - cell "Calgary corpus · Canterbury corpus · Silesia corpus · enwik8, enwik9" [ref=e1167]:
+                    - list [ref=e1169]:
+                      - listitem [ref=e1170]:
+                        - link "Calgary corpus" [ref=e1171] [cursor=pointer]:
+                          - /url: /wiki/Calgary_corpus
+                        - text: ·
+                      - listitem [ref=e1172]:
+                        - link "Canterbury corpus" [ref=e1173] [cursor=pointer]:
+                          - /url: /wiki/Canterbury_corpus
+                        - text: ·
+                      - listitem [ref=e1174]:
+                        - link "Silesia corpus" [ref=e1175] [cursor=pointer]:
+                          - /url: /wiki/Silesia_corpus
+                        - text: ·
+                      - listitem [ref=e1176]:
+                        - link "enwik8, enwik9" [ref=e1177] [cursor=pointer]:
+                          - /url: /wiki/Hutter_Prize
+                - row "3D computer graphics 3DBenchy · Cornell box · Stanford bunny · Stanford dragon · Utah teapot · List" [ref=e1178]:
+                  - rowheader "3D computer graphics" [ref=e1179]:
+                    - link "3D computer graphics" [ref=e1180] [cursor=pointer]:
+                      - /url: /wiki/3D_computer_graphics
+                  - cell "3DBenchy · Cornell box · Stanford bunny · Stanford dragon · Utah teapot · List" [ref=e1181]:
+                    - list [ref=e1183]:
+                      - listitem [ref=e1184]:
+                        - link "3DBenchy" [ref=e1185] [cursor=pointer]:
+                          - /url: /wiki/3DBenchy
+                        - text: ·
+                      - listitem [ref=e1186]:
+                        - link "Cornell box" [ref=e1187] [cursor=pointer]:
+                          - /url: /wiki/Cornell_box
+                        - text: ·
+                      - listitem [ref=e1188]:
+                        - link "Stanford bunny" [ref=e1189] [cursor=pointer]:
+                          - /url: /wiki/Stanford_bunny
+                        - text: ·
+                      - listitem [ref=e1190]:
+                        - link "Stanford dragon" [ref=e1191] [cursor=pointer]:
+                          - /url: /wiki/Stanford_dragon
+                        - text: ·
+                      - listitem [ref=e1192]:
+                        - link "Utah teapot" [ref=e1193] [cursor=pointer]:
+                          - /url: /wiki/Utah_teapot
+                        - text: ·
+                      - listitem [ref=e1194]:
+                        - link "List" [ref=e1195] [cursor=pointer]:
+                          - /url: /wiki/List_of_common_3D_test_models
+                - row "2D computer graphics Ghostscript tiger · Lenna" [ref=e1196]:
+                  - rowheader "2D computer graphics" [ref=e1197]:
+                    - link "2D computer graphics" [ref=e1198] [cursor=pointer]:
+                      - /url: /wiki/2D_computer_graphics
+                  - cell "Ghostscript tiger · Lenna" [ref=e1199]:
+                    - list [ref=e1201]:
+                      - listitem [ref=e1202]:
+                        - link "Ghostscript tiger" [ref=e1203] [cursor=pointer]:
+                          - /url: /wiki/File:Ghostscript_Tiger.svg
+                        - text: ·
+                      - listitem [ref=e1204]:
+                        - link "Lenna" [ref=e1206] [cursor=pointer]:
+                          - /url: /wiki/Lenna
+                - row "Typography (filler text) Etaoin shrdlu · Hamburgevons · Lorem ipsum · The quick brown fox jumps over the lazy dog" [ref=e1207]:
+                  - rowheader "Typography (filler text)" [ref=e1208]:
+                    - link "Typography" [ref=e1209] [cursor=pointer]:
+                      - /url: /wiki/Typography
+                    - text: (
+                    - link "filler text" [ref=e1210] [cursor=pointer]:
+                      - /url: /wiki/Filler_text
+                    - text: )
+                  - cell "Etaoin shrdlu · Hamburgevons · Lorem ipsum · The quick brown fox jumps over the lazy dog" [ref=e1211]:
+                    - list [ref=e1213]:
+                      - listitem [ref=e1214]:
+                        - link "Etaoin shrdlu" [ref=e1215] [cursor=pointer]:
+                          - /url: /wiki/Etaoin_shrdlu
+                        - text: ·
+                      - listitem [ref=e1216]:
+                        - link "Hamburgevons" [ref=e1217] [cursor=pointer]:
+                          - /url: /wiki/Hamburgevons
+                        - text: ·
+                      - listitem [ref=e1218]:
+                        - link "Lorem ipsum" [ref=e1219] [cursor=pointer]:
+                          - /url: /wiki/Lorem_ipsum
+                        - text: ·
+                      - listitem [ref=e1220]:
+                        - link "The quick brown fox jumps over the lazy dog" [ref=e1221] [cursor=pointer]:
+                          - /url: /wiki/The_quick_brown_fox_jumps_over_the_lazy_dog
+                - row "Other Acid (1 · 2 · 3) · \"Bad Apple!!\" · Big Buck Bunny · EICAR test file · Functions for optimization · GTUBE · Harvard sentences · \"The North Wind and the Sun\" · \"Tom's Diner\" · SMPTE universal leader · EURion constellation · Webdriver Torso · 1951 USAF resolution test chart" [ref=e1222]:
+                  - rowheader "Other" [ref=e1223]
+                  - cell "Acid (1 · 2 · 3) · \"Bad Apple!!\" · Big Buck Bunny · EICAR test file · Functions for optimization · GTUBE · Harvard sentences · \"The North Wind and the Sun\" · \"Tom's Diner\" · SMPTE universal leader · EURion constellation · Webdriver Torso · 1951 USAF resolution test chart" [ref=e1224]:
+                    - list [ref=e1226]:
+                      - listitem [ref=e1227]:
+                        - text: Acid
+                        - list [ref=e1228]:
+                          - listitem [ref=e1229]:
+                            - text: (
+                            - link "1" [ref=e1230] [cursor=pointer]:
+                              - /url: /wiki/Acid1
+                            - text: ·
+                          - listitem [ref=e1231]:
+                            - link "2" [ref=e1232] [cursor=pointer]:
+                              - /url: /wiki/Acid2
+                            - text: ·
+                          - listitem [ref=e1233]:
+                            - link "3" [ref=e1234] [cursor=pointer]:
+                              - /url: /wiki/Acid3
+                            - text: )
+                        - text: ·
+                      - listitem [ref=e1235]:
+                        - link "\"Bad Apple!!\"" [ref=e1236] [cursor=pointer]:
+                          - /url: /wiki/Touhou_Project#Music
+                        - text: ·
+                      - listitem [ref=e1237]:
+                        - link "Big Buck Bunny" [ref=e1239] [cursor=pointer]:
+                          - /url: /wiki/Big_Buck_Bunny
+                        - text: ·
+                      - listitem [ref=e1240]:
+                        - link "EICAR test file" [ref=e1241] [cursor=pointer]:
+                          - /url: /wiki/EICAR_test_file
+                        - text: ·
+                      - listitem [ref=e1242]:
+                        - link "Functions for optimization" [ref=e1243] [cursor=pointer]:
+                          - /url: /wiki/Test_functions_for_optimization
+                        - text: ·
+                      - listitem [ref=e1244]:
+                        - link "GTUBE" [ref=e1245] [cursor=pointer]:
+                          - /url: /wiki/GTUBE
+                        - text: ·
+                      - listitem [ref=e1246]:
+                        - link "Harvard sentences" [ref=e1247] [cursor=pointer]:
+                          - /url: /wiki/Harvard_sentences
+                        - text: ·
+                      - listitem [ref=e1248]:
+                        - link "\"The North Wind and the Sun\"" [ref=e1249] [cursor=pointer]:
+                          - /url: /wiki/The_North_Wind_and_the_Sun#Use_in_phonetic_demonstrations
+                        - text: ·
+                      - listitem [ref=e1250]:
+                        - link "\"Tom's Diner\"" [ref=e1251] [cursor=pointer]:
+                          - /url: /wiki/Tom%27s_Diner#The_"Mother_of_the_MP3"
+                        - text: ·
+                      - listitem [ref=e1252]:
+                        - link "SMPTE universal leader" [ref=e1253] [cursor=pointer]:
+                          - /url: /wiki/Film_leader
+                        - text: ·
+                      - listitem [ref=e1254]:
+                        - link "EURion constellation" [ref=e1255] [cursor=pointer]:
+                          - /url: /wiki/EURion_constellation
+                        - text: ·
+                      - listitem [ref=e1256]:
+                        - link "Webdriver Torso" [ref=e1257] [cursor=pointer]:
+                          - /url: /wiki/Webdriver_Torso
+                        - text: ·
+                      - listitem [ref=e1258]:
+                        - link "1951 USAF resolution test chart" [ref=e1259] [cursor=pointer]:
+                          - /url: /wiki/1951_USAF_resolution_test_chart
+        - generic [ref=e1261]:
+          - link "Categories" [ref=e1262] [cursor=pointer]:
+            - /url: /wiki/Help:Category
+          - text: ":"
+          - list [ref=e1263]:
+            - listitem [ref=e1264]:
+              - link "Test items in computer languages" [ref=e1265] [cursor=pointer]:
+                - /url: /wiki/Category:Test_items_in_computer_languages
+            - listitem [ref=e1266]:
+              - link "Computer programming folklore" [ref=e1267] [cursor=pointer]:
+                - /url: /wiki/Category:Computer_programming_folklore
+    - contentinfo [ref=e1269]:
+      - list [ref=e1270]:
+        - listitem [ref=e1271]: This page was last edited on 7 February 2026, at 05:58 (UTC).
+        - listitem [ref=e1272]:
+          - text: Text is available under the
+          - link "Creative Commons Attribution-ShareAlike 4.0 License" [ref=e1273] [cursor=pointer]:
+            - /url: /wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License
+          - text: ; additional terms may apply. By using this site, you agree to the
+          - link "Terms of Use" [ref=e1274] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use
+          - text: and
+          - link "Privacy Policy" [ref=e1275] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy
+          - text: . Wikipedia® is a registered trademark of the
+          - link "Wikimedia Foundation, Inc." [ref=e1276] [cursor=pointer]:
+            - /url: https://wikimediafoundation.org/
+          - text: ", a non-profit organization."
+      - list:
+        - listitem [ref=e1277]:
+          - link "Privacy policy" [ref=e1278] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy
+        - listitem [ref=e1279]:
+          - link "About Wikipedia" [ref=e1280] [cursor=pointer]:
+            - /url: /wiki/Wikipedia:About
+        - listitem [ref=e1281]:
+          - link "Disclaimers" [ref=e1282] [cursor=pointer]:
+            - /url: /wiki/Wikipedia:General_disclaimer
+        - listitem [ref=e1283]:
+          - link "Contact Wikipedia" [ref=e1284] [cursor=pointer]:
+            - /url: //en.wikipedia.org/wiki/Wikipedia:Contact_us
+        - listitem [ref=e1285]:
+          - link "Legal & safety contacts" [ref=e1286] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information
+        - listitem [ref=e1287]:
+          - link "Code of Conduct" [ref=e1288] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct
+        - listitem [ref=e1289]:
+          - link "Developers" [ref=e1290] [cursor=pointer]:
+            - /url: https://developer.wikimedia.org
+        - listitem [ref=e1291]:
+          - link "Statistics" [ref=e1292] [cursor=pointer]:
+            - /url: https://stats.wikimedia.org/#/en.wikipedia.org
+        - listitem [ref=e1293]:
+          - link "Cookie statement" [ref=e1294] [cursor=pointer]:
+            - /url: https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement
+        - listitem [ref=e1295]:
+          - link "Mobile view" [ref=e1296] [cursor=pointer]:
+            - /url: //en.wikipedia.org/w/index.php?title=%22Hello,_World!%22_program&mobileaction=toggle_view_mobile
+      - list [ref=e1297]:
+        - listitem [ref=e1298]:
+          - link "Wikimedia Foundation" [ref=e1299] [cursor=pointer]:
+            - /url: https://www.wikimedia.org/
+            - img "Wikimedia Foundation" [ref=e1301]
+        - listitem [ref=e1302]:
+          - link "Powered by MediaWiki" [ref=e1303] [cursor=pointer]:
+            - /url: https://www.mediawiki.org/
+            - img "Powered by MediaWiki" [ref=e1305]
+  - generic [ref=e1306]:
+    - list
